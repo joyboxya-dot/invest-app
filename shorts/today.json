@@ -1,92 +1,61 @@
 {
-  "date": "2026-11-28",
-  "built_at": "2026-11-28 13:08",
+  "date": "2026-11-29",
+  "built_at": "2026-11-29 12:10",
   "timezone": "Asia/Seoul",
   "backend": "rss",
   "channels": [
     {
-      "board_summary": "11/28 기준, 후보 7건에서 장면·갈등·기괴 과학 축으로 7건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "board_summary": "11/29 기준, 후보 4건에서 장면·갈등·기괴 과학 축으로 4건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
       "items": [
         {
-          "item": "‘김정은 추가 방중설’에 국정원 “여러 동향 주시 중”",
-          "hook": "김정은 추가 방중설에 국정원 여러 동향 주시 중",
-          "topic": "북한",
-          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
-          "source_name": "한겨레",
-          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHM3h1NUdMSTRkbmJvTjZ0c082VzExcmprQ3ZoRFJudkhaSFR2aEZVMGRoWThYT194c0Q3bTl0cnNORWpGWEJuM3dvcm9SZEtaSEtvVkJxb1hEQjhsM3BRbXJrQUlBS1NE?oc=5",
-          "source_date": "2026-11-28"
-        },
-        {
-          "item": "김정은 패밀리의 ‘방패’… 송도원야영소 지하의 비밀[주성하의 ‘北토크’]",
-          "hook": "김정은 패밀리의 방패… 송도원야영소 지하의 비밀",
-          "topic": "북한",
-          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
-          "source_name": "동아일보",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTLUtoSk1CYnVOd0RUeVhwTV9iMjdVQjRsaGdkTElJU2wwLVpSU0JTTVJzNkV4dm9GamNyaEVhMDBOS3RSY2dtZGtmOVhUWHJJV3RBanFCQTYxQjRzRXQzWjNxS193dWFfa0M4NEFHX3JMMHNoZExR0gFmQVVfeXFMTmsyVExLX0FIY09BVE5jamY1OHhpNVVDMjdSLU5Lb05pMFBkbjRXR3R1bktWNHRqbmViTEZOTzBMbm1jVW02bjJhZ0dVaU9ydmo3UnY2MnNQSzVXeDRGLXJINUxoWDV3?oc=5",
-          "source_date": "2026-11-28"
-        },
-        {
-          "item": "[금주의 관심인물] 국정원장 후보 강금실·'9급 비하 논란' 정영란",
-          "hook": "국정원장 후보 강금실·9급 비하 논란 정영란",
-          "topic": "이슈",
-          "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "연합뉴스",
-          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PRk5KSjFGcEZKTHc1OXVqTy1aSW1aUUJqSzhsRzVLZnFtUGJZLXpjdmJUeU13eW5YVGxFMm1rUVV1UGZQOFd4NTlid0dLXzBTeTZwZFVRNTlfa2PSAWBBVV95cUxQNExYMUwtSjRpcWtUVGx2c1Q1SUhZM3UxOHJmYWFsTHRFUFktUXo4dGpyZ1BwcTk5TkJmSlU4cldkSzZXY3hSblBpME44dERWWHI5dERoYUxmYXVLWV9KS1U?oc=5",
-          "source_date": "2026-11-27"
-        },
-        {
-          "item": "“미쳤다, 젠슨 황 복귀 알고 4천억 콜옵션 수익 ”…SNS 글 진위 논란",
-          "hook": "미쳤다, 젠슨 황 복귀 알고 4천억 콜옵션 수익 …SNS 글 진위 논란",
-          "topic": "이슈",
-          "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "한겨레",
-          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCdXYxTjF0U19LUXU0WEpLaEh1VUFZQXlZczZkcExxbng5V1pweEs3VDdxS1k3dkx4Ynhha21OTklnSkdOQ2o0WnZYSkNvck5tdnRFNzYxMVZsM0ZEYlhXc3U4RDR4bzM2MVRmRjh5QQ?oc=5",
-          "source_date": "2026-11-27"
-        },
-        {
-          "item": "흑설탕이 몸에 더 좋다?!! 백설탕·황설탕·흑설탕의 결정적 차이와 당도 진실",
-          "hook": "흑설탕이 몸에 더 좋다?!! 백설탕·황설탕·흑설탕의 결정적 차이와 당도 진실",
-          "topic": "이슈",
-          "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "한국공공정책신문",
-          "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1xa3hyZlR4NjR1Snd4VEhGQ2tBSVEwelVwT3Mxd0x3cnQxeXc1YmJsM1l3VER3Z1RJYW51bzZiYUZpTTA?oc=5",
-          "source_date": "2026-11-28"
-        },
-        {
-          "item": "오세훈, ‘한강버스 허위사실 공표’ 혐의로 경찰 조사받아",
-          "hook": "오세훈, 한강버스 허위사실 공표 혐의로 경찰 조사받아",
+          "item": "경찰, ‘전 연인 협박·스토킹’ 남경필 전 경기지사 아들 구속영장 신청",
+          "hook": "경찰, 전 연인 협박·스토킹 남경필 전 경기지사 아들 구속영장 신청",
           "topic": "사건",
           "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "한겨레",
-          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRd0ZjVDVBTjNuY2MwZEpwVHN0ZVh1SmNjdEtKZGlXZnZrLU81cVZjcHpoNjNLMFlZVGdVNVllc3UxS3g0VC1LVlVzbHhoTXJVLXM2MWI4dzRTeXI3ZzVWQ1R2b0lzVzhnQVA2ZmpXd0h5Zw?oc=5",
-          "source_date": "2026-11-27"
+          "source_name": "경향신문",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ERm9ZVUdKUEc5bjJlSy05OExxOENGRFg1dXUyWDhRdHVjUWU1YnhMNUxQbnNYNm1Lb1pRdjgxcXJRc2pmVnBKSC1RZ3R5YVBZNlNlWnM5a3VwQdIBX0FVX3lxTE5HY0Jtd1ZQSDB6amNlN2JDOFdJdG9SWDU5R1E2NkhoNllESFNZcTN5enNEaVAxZkRxdGd3cjVtV0VwN0h3SUJ0Q1pxbWhYdFBnbDFPUVkxTzItSmRsN0tz?oc=5",
+          "source_date": "2026-11-28"
         },
         {
-          "item": "인천공항 전역한 20대 남성 가방에서 공포탄 적발‥경찰 조사",
-          "hook": "인천공항 전역한 20대 남성 가방에서 공포탄 적발‥경찰 조사",
+          "item": "강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란 반박",
+          "hook": "강금실 중국 특별고문, 박근혜 정부 때 무보수 명예직…친중 논란 반박",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLWDZpZkl5UFhuWGROaWU1eDlqWnoySkU4cWxMZDJqVFNyOEFZX1ZFc0RXbWNMc001cE5EZzVQWERDWmtTRzgzWWFEUVdlV3doM1JmR2hxSFhLcW1nOENOeXFZX3lOamhjRGtZ?oc=5",
+          "source_date": "2026-11-28"
+        },
+        {
+          "item": "밤 10시 직원 400명 호출한 회장님…이해욱 DL그룹 회장 논란",
+          "hook": "밤 10시 직원 400명 호출한 회장님…이해욱 DL그룹 회장 논란",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "주간조선",
+          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqZlF5MVI5Tm9tdFljRDY5QVYybTMxLUU4T2I0aG4yN2hmWDZDYktWSV9URklGLWpWRUlKQnVjN2pxX09YTzVlX0ZzdTRMTVZZbmQyOTE1SHBMOFlPb21fNXdOcm5FejJwUzhv?oc=5",
+          "source_date": "2026-11-28"
+        },
+        {
+          "item": "경찰, ‘리트 만점’ 고 이진우 씨 휴대전화 확보",
+          "hook": "경찰, 리트 만점 고 이진우 씨 휴대전화 확보",
           "topic": "사건",
           "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "MBC 뉴스",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NeDNPYU00Z3NHOEJacnMycTZJdldvYWZxTGlLVnNHaFNfZlFRTGY3OFpvdFpBMU9BNmEwRkhIZHRjREhiOVRSaU1FOWdwdl9zaC0wUHJxM3ZvcWx2QmxCTzJaQkdFTlNQVkwtdVpvX3ZqaEpULVc00gF3QVVfeXFMT2lBaFE1UVlyNjBVTG5XNmplU3BGYUZxTEdrcmU4MTlRa0ZXNHdveFFDWUVla29vMGRuVS1iemJrdUdzTjY4YlB0V0d5TVIzcFJKQkhjZldPNTJ6aFpmaVhHcWVnQndZOTJzU1h4UlZXTXo2OENhUXc?oc=5",
-          "source_date": "2026-11-28"
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3SVN5MkdoeE1nbHZOY1R4cExnQVMtVDlwN3d3cTRHallnMWlueFRtSEdvMFJDMF91NU5DTEJTZjdBSVIza2theGdfcm90ZzF5TlFld0xlQnhObzg?oc=5",
+          "source_date": "2026-11-29"
         }
       ],
       "top5": [
         1,
         2,
         3,
-        4,
-        5
+        4
       ],
       "buckets": {
         "domestic": [
           1,
           2,
           3,
-          4,
-          5,
-          6,
-          7
+          4
         ],
         "money": [],
         "tech": [],
@@ -99,10 +68,30 @@
       "format": "gunlimbo",
       "mode": "rss",
       "model": "",
-      "news_count": 7
+      "news_count": 4
     },
     {
-      "categories": [],
+      "categories": [
+        {
+          "id": "incident",
+          "title": "⚠️ 사건·사고",
+          "items": [
+            {
+              "item": "고경표 경찰 출석 / 송민호 재복무 / 임지연·이도현 결별 / 양홍원·원현주 이혼 [주간 대중문화 이슈]",
+              "hook": "고경표 경찰 출석 / 송민호 재복무 / 임지연·이도현 결별 / 양홍원·원현주 이혼",
+              "topic": "사건",
+              "summary": "고경표 경찰 출석 / 송민호 재복무 / 임지연·이도현 결별 / 양홍원·원현주 이혼 [주간 대중문화 이슈] 고경표 경찰 출석 / 송민호 재복무 / 임지연·이도현 결별 / 양홍원·원현주 이혼 [주간 대중문화 이슈]    데일리안    '만취 음주 운전' 고경표, 경찰 조사…울먹이며 \"무책임한 모습 죄송\"    YTN    고경표 음주 운전 후폭풍… 소속사 대납이 부를 '세금 폭탄'의 나비효과    글로벌이코노믹    고경표 빠진 사과문→영상은 유지...유재석 '핑계고' 진정성 없는 뒷수습    조선일보    ‘음주운전’ 고경표, 과거 공사 차량 접촉사고 일화도 ‘파묘’    스포츠경향",
+              "openings": [
+                "고경표 경찰 출석 / 송민호 재복무 / 임지연·이도현 결별 / 양홍원·원현주 이혼 [주간 대중문화 이슈]."
+              ],
+              "source_name": "데일리안",
+              "source_date": "2026-11-28",
+              "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWVlwMlQwR1RmTUlaQWZ0Z095aVFQclRrY21ZcUVEUkpMaUstVGlfeWFVb2ptem1YendWbnNjR0UxRXRFSXJhT2k0S0IwaUwxekZjYWJPWVYyU0V5S3V2TXVOcGl0eXh5M25hMHo1NzNremJ2RVNGSjRvei1Pc0hTd01ISGw0V1hKS2M1RHJmQ0pUd1VWUnVmQl9oYjZxcGZ4NXV6TjhiMUx2TWxtdEhlU21jcWNhRklDSVozcDRiT0ktNnA3a1NvWW16NVN3WHRSVWlYb2M2QnlFaHVDUzhjUUhCSk5sUDF1Sm1mUllhZ0hzRFZMelNFQU5abEFHUEZzQUFKZHZGQjUtdlgyOF9yTTBfLVNfc0hB?oc=5",
+              "priority": "B"
+            }
+          ]
+        }
+      ],
       "tips": {
         "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
         "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
@@ -114,7 +103,7 @@
       "format": "mix",
       "mode": "rss",
       "model": "",
-      "news_count": 7
+      "news_count": 4
     }
   ]
 }
