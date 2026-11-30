@@ -1,0 +1,130 @@
+{
+  "date": "2026-11-30",
+  "built_at": "2026-11-30 12:39",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "11/30 기준, 후보 8건에서 장면·갈등·기괴 과학 축으로 8건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "북한 “12월 말 최고인민회의 소집”…김정은 곧 방중",
+          "hook": "북한 12월 말 최고인민회의 소집…김정은 곧 방중",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qNUgwXy02SS05STE2M1Y1NnFtc1dKQ1lpcmdEbjJyQkQxT0JMRWM1SmJDcGM4a0NaSnpCQk4waTQwaEV3bEMzMTlrY1ktUWJ4MHZwN2s4aEltaHZpQmVpZEVxREFZSlRw?oc=5",
+          "source_date": "2026-11-30"
+        },
+        {
+          "item": "[속보] 김정은, 시진핑 초청으로 중국 국빈 방문 예정",
+          "hook": "김정은, 시진핑 초청으로 중국 국빈 방문 예정",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUUNGUlRsMlBsQmhxTDA3YUc1Q0NMaUFBSTI0cGxNTzdDeGVpRkVia0RJUGV6aC14aVZvQjFPUFE2bjZtaWdZV0padUZaOWVZUUZKMHNNS3dGVXVpbTZ4MTlRSTVpT0RqWnJHRA?oc=5",
+          "source_date": "2026-11-30"
+        },
+        {
+          "item": "[속보] 국정원 “김정은 오늘 오후 열차로 중국으로 출발, 내일 새벽 단둥 경유할 듯” 국회 보고",
+          "hook": "국정원 김정은 오늘 오후 열차로 중국으로 출발, 내일 새벽 단둥 경유할 듯 국회 보고",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Sy1na1Vkb2FuS2xnRk8yLXFTbXJLMnpsN0E2czM4RGtkV2MwTHZvX0U1TUZvZzZHRjdLVnZCR2hwNm5wT0d2S0k5SWRnZmxEX2gydDUtNS1lNVNNY3dQcm1ma3UxQQ?oc=5",
+          "source_date": "2026-11-30"
+        },
+        {
+          "item": "한국서 논란된 ‘커닝 안경’, 미국서도 골칫거리 착용 금지 확산",
+          "hook": "한국서 논란된 커닝 안경, 미국서도 골칫거리 착용 금지 확산",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9STXN3M2c5dTc0WF91dDJKdWROMmM3aEl3S2hYUmFjRUNfOHBVb1FlYUgyRVkwRzZieU1kaE1PbGFZSFpzdXZQZURxZ1JlRVk3U0FBa1dqYmwtVzc0N3MxSTJTQ0JMd2cwaUNmZ3dWaw?oc=5",
+          "source_date": "2026-11-29"
+        },
+        {
+          "item": "고용노동부, DL그룹 이해욱 회장 갑질 논란 경위 파악 나서",
+          "hook": "고용노동부, DL그룹 이해욱 회장 갑질 논란 경위 파악 나서",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4M25BRGh5ODgyUEdXYVRwTVZWRzFfUURFTmdqSXNrc3NRbG9wdGswYlE0M25tZDE4MUh1WVdDSXBfTXRrTnBBUHJKaGlKLUtkYkFMa1BxbC1pVnc?oc=5",
+          "source_date": "2026-11-30"
+        },
+        {
+          "item": "한국 ‘커닝 논란’ 부른 스마트 안경, 미국 일터에서도 골머리",
+          "hook": "한국 커닝 논란 부른 스마트 안경, 미국 일터에서도 골머리",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "JTBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rdU80WWNUdmtteGdpV25JYVlqOWdWRUN3Q2d4NUJpc19kRkNReVR6ZVRnTy1rOXVwWHFYSE5WUXJhY2lKTjc5dFpNRWxIMWt0amM2MA?oc=5",
+          "source_date": "2026-11-29"
+        },
+        {
+          "item": "[기타] 테슬라 잡겠다는 자율주행 근황",
+          "hook": "테슬라 잡겠다는 자율주행 근황",
+          "topic": "연예",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "인벤",
+          "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5VXVGN3VlTTJYeGJ6Xy1RSG1ZSGpoSXM0c1JRMFZONTdydThJUXo3QW1pTUE5Q01paGw2enBGRnVfeTNjbkpSNktXZS15c2FrYlVRWEU2VXVMUjN0UTVGZkRR?oc=5",
+          "source_date": "2026-11-30"
+        },
+        {
+          "item": "경찰, ‘리트 부정행위 의혹’ 이진우 압수품 분석…공범 수사 진행 중",
+          "hook": "경찰, 리트 부정행위 의혹 이진우 압수품 분석…공범 수사 진행 중",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52dVJTSzNnaFdva1g1TUZaaWV4SUx0UVByVWljeVdPbHBCMmJEU2JCRkV5UUdiTkotMXBQaVdWTVNkQlRsZ0JCLWtweUw1UkltYWZ4REY4S1N2NUQ1ZmU5ZEJsR0ladw?oc=5",
+          "source_date": "2026-11-30"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 8
+    },
+    {
+      "categories": [],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 6
+    }
+  ]
+}
