@@ -1,83 +1,74 @@
 {
-  "date": "2026-11-30",
-  "built_at": "2026-11-30 12:39",
+  "date": "2026-12-01",
+  "built_at": "2026-12-01 20:06",
   "timezone": "Asia/Seoul",
   "backend": "rss",
   "channels": [
     {
-      "board_summary": "11/30 기준, 후보 8건에서 장면·갈등·기괴 과학 축으로 8건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "board_summary": "12/01 기준, 후보 7건에서 장면·갈등·기괴 과학 축으로 7건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
       "items": [
         {
-          "item": "북한 “12월 말 최고인민회의 소집”…김정은 곧 방중",
-          "hook": "북한 12월 말 최고인민회의 소집…김정은 곧 방중",
-          "topic": "북한",
-          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
-          "source_name": "한겨레",
-          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qNUgwXy02SS05STE2M1Y1NnFtc1dKQ1lpcmdEbjJyQkQxT0JMRWM1SmJDcGM4a0NaSnpCQk4waTQwaEV3bEMzMTlrY1ktUWJ4MHZwN2s4aEltaHZpQmVpZEVxREFZSlRw?oc=5",
-          "source_date": "2026-11-30"
-        },
-        {
-          "item": "[속보] 김정은, 시진핑 초청으로 중국 국빈 방문 예정",
-          "hook": "김정은, 시진핑 초청으로 중국 국빈 방문 예정",
-          "topic": "북한",
-          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
-          "source_name": "한겨레",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUUNGUlRsMlBsQmhxTDA3YUc1Q0NMaUFBSTI0cGxNTzdDeGVpRkVia0RJUGV6aC14aVZvQjFPUFE2bjZtaWdZV0padUZaOWVZUUZKMHNNS3dGVXVpbTZ4MTlRSTVpT0RqWnJHRA?oc=5",
-          "source_date": "2026-11-30"
-        },
-        {
-          "item": "[속보] 국정원 “김정은 오늘 오후 열차로 중국으로 출발, 내일 새벽 단둥 경유할 듯” 국회 보고",
-          "hook": "국정원 김정은 오늘 오후 열차로 중국으로 출발, 내일 새벽 단둥 경유할 듯 국회 보고",
-          "topic": "북한",
-          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
-          "source_name": "KBS 뉴스",
-          "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Sy1na1Vkb2FuS2xnRk8yLXFTbXJLMnpsN0E2czM4RGtkV2MwTHZvX0U1TUZvZzZHRjdLVnZCR2hwNm5wT0d2S0k5SWRnZmxEX2gydDUtNS1lNVNNY3dQcm1ma3UxQQ?oc=5",
-          "source_date": "2026-11-30"
-        },
-        {
-          "item": "한국서 논란된 ‘커닝 안경’, 미국서도 골칫거리 착용 금지 확산",
-          "hook": "한국서 논란된 커닝 안경, 미국서도 골칫거리 착용 금지 확산",
-          "topic": "이슈",
-          "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "한겨레",
-          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9STXN3M2c5dTc0WF91dDJKdWROMmM3aEl3S2hYUmFjRUNfOHBVb1FlYUgyRVkwRzZieU1kaE1PbGFZSFpzdXZQZURxZ1JlRVk3U0FBa1dqYmwtVzc0N3MxSTJTQ0JMd2cwaUNmZ3dWaw?oc=5",
-          "source_date": "2026-11-29"
-        },
-        {
-          "item": "고용노동부, DL그룹 이해욱 회장 갑질 논란 경위 파악 나서",
-          "hook": "고용노동부, DL그룹 이해욱 회장 갑질 논란 경위 파악 나서",
-          "topic": "이슈",
-          "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "KBS 뉴스",
-          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4M25BRGh5ODgyUEdXYVRwTVZWRzFfUURFTmdqSXNrc3NRbG9wdGswYlE0M25tZDE4MUh1WVdDSXBfTXRrTnBBUHJKaGlKLUtkYkFMa1BxbC1pVnc?oc=5",
-          "source_date": "2026-11-30"
-        },
-        {
-          "item": "한국 ‘커닝 논란’ 부른 스마트 안경, 미국 일터에서도 골머리",
-          "hook": "한국 커닝 논란 부른 스마트 안경, 미국 일터에서도 골머리",
-          "topic": "이슈",
-          "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "JTBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rdU80WWNUdmtteGdpV25JYVlqOWdWRUN3Q2d4NUJpc19kRkNReVR6ZVRnTy1rOXVwWHFYSE5WUXJhY2lKTjc5dFpNRWxIMWt0amM2MA?oc=5",
-          "source_date": "2026-11-29"
-        },
-        {
-          "item": "[기타] 테슬라 잡겠다는 자율주행 근황",
-          "hook": "테슬라 잡겠다는 자율주행 근황",
-          "topic": "연예",
-          "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "인벤",
-          "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5VXVGN3VlTTJYeGJ6Xy1RSG1ZSGpoSXM0c1JRMFZONTdydThJUXo3QW1pTUE5Q01paGw2enBGRnVfeTNjbkpSNktXZS15c2FrYlVRWEU2VXVMUjN0UTVGZkRR?oc=5",
-          "source_date": "2026-11-30"
-        },
-        {
-          "item": "경찰, ‘리트 부정행위 의혹’ 이진우 압수품 분석…공범 수사 진행 중",
-          "hook": "경찰, 리트 부정행위 의혹 이진우 압수품 분석…공범 수사 진행 중",
+          "item": "경찰, 한양대 논술 초소형카메라 20대 수험생 구속영장 신청",
+          "hook": "경찰, 한양대 논술 초소형카메라 20대 수험생 구속영장 신청",
           "topic": "사건",
           "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "KBS 뉴스",
-          "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52dVJTSzNnaFdva1g1TUZaaWV4SUx0UVByVWljeVdPbHBCMmJEU2JCRkV5UUdiTkotMXBQaVdWTVNkQlRsZ0JCLWtweUw1UkltYWZ4REY4S1N2NUQ1ZmU5ZEJsR0ladw?oc=5",
-          "source_date": "2026-11-30"
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZeEpWV25PdTg1aHI3dG9BOG9YNzk0dUlvbkhwdW9mUlVlTS1WaVRsZWJGVUN0V0lEMVFOTGhPek01bFdCcm9zcTlkMjkwOVNiZkcxUFZWRnpNZHRLSl9EQUVGQVN6dWJLWE9nRzBncTQ4cy16SzNZ0gF3QVVfeXFMT1Z5MlU5dUduMU5YRElGUklJbTAwclpLdWNWZTF4MV9mdFNiU2tFdWtqUmJTY0JEU2djaHk1ZE1ZTWNLTVUwQmpMbC1lcHhFMGg0d2wwdFBIMlhwQ2xtVDJkWl9aNGxyRzRiUDBSUjh0OTJIZ053UHc?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "[속보] 중 “시진핑-김정은 국빈 환영식 후 정상회담 시작”",
+          "hook": "중 시진핑-김정은 국빈 환영식 후 정상회담 시작",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNDVoRTRmTU9XWnF3UFRhSGtWRnlfODZpZ3RaMllVeTBEUTlTVEw0anI1ZHZ6bFJVRS1nS0EzZXBRdzN3Ukc1M05iU21Ybl9hWFNVNVlQeThLbmNuRS1VbmNyZXRsRW40Ny1MWGpQRGR4TXY3dC1lMFVfbng1eE9ZVjVn?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "“김정은, 미국의 추가 양보 기대하고 지난달 북·미회담 거절했을 수도”…일 전문가 분석",
+          "hook": "김정은, 미국의 추가 양보 기대하고 지난달 북·미회담 거절했을 수도…일 전문가 분석",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "경향신문",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fbHZLLVBSQ3lRY05BZVYtRTVhTjlZQnN2cWJyUnJMVVF2RHJ0bmVTWkhUeU01cFB3TGdTT2sxeEFweGxfdUVvV1BySzhVQkFnQUlGWV8za1RDZ9IBX0FVX3lxTE54Q29qMTduaEpSNlNSSHozbXRLVGx6cXRZODhsS3k3U2hrOFd2LU5uODVXNzV2RGRJeXJ1RGhxYkc2MFBBUWliYkpnODBMM29FSHBmRWU4bTFWRm0yZXN3?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "단독 노동부, '이해욱 갑질 논란' DL이앤씨 본사 기획감독 착수",
+          "hook": "단독 노동부, 이해욱 갑질 논란 DL이앤씨 본사 기획감독 착수",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "YTN",
+          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZFFQa2J6ZGY3aUo4R21KM1JkbF8yWXVIVUZfNW5PZ0lGRXZ2Y0JDdExIbUJfWTdpRnNFR0tqa1JuNmhkaXROclZDUzQtc0oxTGZsUHJGcXdyb2xzdHc?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "중수청·경찰 합동 ‘내란특수본’ 공식 출범…종료 기한 없이 활동",
+          "hook": "중수청·경찰 합동 내란특수본 공식 출범…종료 기한 없이 활동",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NT0hBMlN3UGpwTlJ1WlJ5Y1M1b2REME1kZGN1aU5YMi1ZaTJvZ1AyNkVVT3owUXpNUUF6WGNyelBCTkJMamRfZFdzc3l3NHhWcl9LYmIyREw3RzE0WWhfVk9wT3ROSzNhT3Z5eWlkNVRxQQ?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "경찰, 김상욱 울산시장 선거법 사건 모두 불송치 결정",
+          "hook": "경찰, 김상욱 울산시장 선거법 사건 모두 불송치 결정",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "조선일보",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDJTVEVZWGJHdHJ2TGFibE5VWmNQVG1aZDNaWHl4UExGUnAxRXNpamFIakM5d1h6UHo5aERVOWdXREpXY2wtZWEwLUR6QjNwQTkzLUJwSldEVE5xUVFOZEhmRXFrRzExMXI3Tzl5dmhncVRpNWd3dGVUYkZQcTh3TndZNExFQQ?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "경찰, 오세훈 '허위사실 공표' 불송치‥\"기억·인식에 근거한 발언 해석가능\"",
+          "hook": "경찰, 오세훈 허위사실 공표 불송치‥기억·인식에 근거한 발언 해석가능",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiRVVJRkQ4NUxkMmNJUS1SSURyS2VGRDNLZnhfUHRTR0NkR3J1UmNKQWVkRHlGOGtMaVhFTEFjX1RSVDNNUVNmR2RBOXRpVS1kWkZXT1RBS2tpZlFfc1o4Q0ZxWEhtMUVxUnpwMlN1emtNUXB0c25F0gF3QVVfeXFMUHVJbnVyZFhmc0JzaE9mNVkzdEZpMGZSbDdySm9oQmU5YkFHUHpmM2V1VlpINnhtT2RIOTZmY0Q5YlBzRkFjU0o3SG1rSFhqQVVtdnB3NmVyU3J0NXBuRjd3bEV3ZFJOcFhOYTJWS3FoUUJreWRmWWc?oc=5",
+          "source_date": "2026-12-01"
         }
       ],
       "top5": [
@@ -95,8 +86,7 @@
           4,
           5,
           6,
-          7,
-          8
+          7
         ],
         "money": [],
         "tech": [],
@@ -109,10 +99,30 @@
       "format": "gunlimbo",
       "mode": "rss",
       "model": "",
-      "news_count": 8
+      "news_count": 7
     },
     {
-      "categories": [],
+      "categories": [
+        {
+          "id": "celeb",
+          "title": "🔥 유튜버·연예",
+          "items": [
+            {
+              "item": "'저작권 침해' 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필)",
+              "hook": "저작권 침해 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필)",
+              "topic": "연예",
+              "summary": "'저작권 침해' 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필) '저작권 침해' 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필)    아티브뉴스",
+              "openings": [
+                "'저작권 침해' 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필)."
+              ],
+              "source_name": "아티브뉴스",
+              "source_date": "2026-12-01",
+              "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vbWJHMjBmMTZ1bEQtNzVGcVk1VTRMLUJnUlFhSEY1TzgzU0VCdlFMcTg3R2Z4YlQwdEUwSVRLdmNXMnVaYUdVdi01djRRWnRtakliWVdiNU4xY3ViZDhxU0xfMklGT1BpaUN2RExR?oc=5",
+              "priority": "A"
+            }
+          ]
+        }
+      ],
       "tips": {
         "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
         "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
@@ -124,7 +134,7 @@
       "format": "mix",
       "mode": "rss",
       "model": "",
-      "news_count": 6
+      "news_count": 4
     }
   ]
 }
