@@ -1,6 +1,14 @@
 <!doctype html>
-<html lang="ko" data-built="2026-12-02 12:12" data-stamp="today.json">
+<html lang="ko" data-built="2026-12-02 12:21" data-stamp="today.json">
 <head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="robots" content="noindex,nofollow"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-title" content="일별 수익률"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+  <meta http-equiv="Pragma" content="no-cache"/>
   <script>
 
 (function () {
@@ -40,15 +48,8 @@
     if (document.visibilityState === "visible") checkStamp();
   });
 })();
+
   </script>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="robots" content="noindex,nofollow"/>
-  <meta name="apple-mobile-web-app-capable" content="yes"/>
-  <meta name="apple-mobile-web-app-title" content="일별 수익률"/>
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
-  <meta http-equiv="Pragma" content="no-cache"/>
   <title>일별 수익률</title>
   <style>
     :root {
@@ -183,9 +184,29 @@
     tr.cum td.pin { background: var(--card); color: var(--muted); font-size: .68rem; }
     td.combo { font-weight: 600; }
     /* Latest-month cumulative only: highlight + enlarge 통합 */
-    tr.cum.hi {
+    tr.year {
       position: sticky;
       top: 1.55rem;
+      z-index: 2;
+    }
+    tr.year td {
+      background: #1e293b;
+      border-bottom: 2px solid #93c5fd;
+      font-weight: 650;
+    }
+    tr.year td.pin {
+      background: #1e293b;
+      color: #e4e4e7;
+      font-weight: 650;
+      box-shadow: inset 3px 0 0 #93c5fd;
+    }
+    tr.year td.combo {
+      font-size: .88rem;
+      font-weight: 750;
+    }
+    tr.cum.hi {
+      position: sticky;
+      top: 3.35rem;
       z-index: 2;
     }
     tr.cum.hi td {
@@ -317,7 +338,7 @@
       <div class="nav"><a class="on" href="index.html">일별</a><a class="" href="top10.html">Top10</a></div>
       <div class="actions"><button type="button" class="btn" id="reload">새로고침</button></div>
     </div>
-    <div class='list'><table><thead><tr><th class='pin'>일자</th><th class='sym'>종목1</th><th class='sym'>종목2</th><th class='sym'>종목3</th><th class='sym'>종목4</th><th class='sym'>종목5</th><th>통합 수익률</th></tr></thead><tbody><tr class='cum hi tog open' data-m='2026-12'><td class='pin'><span class='car'></span>26-12 누적</td><td class='down'>4.49</td><td class='up'>0.08</td><td class='down'>2.16</td><td class='down'>0.90</td><td class='down'>2.06</td><td class='combo down'>2.07</td></tr><tr class='day' data-m='2026-12'><td class='pin'>12-01</td><td class='down'>4.49</td><td class='up'>0.08</td><td class='down'>2.16</td><td class='down'>0.90</td><td class='down'>2.06</td><td class='combo down'>2.07</td></tr><tr class='cum past tog' data-m='2026-11'><td class='pin'><span class='car'></span>26-11 누적</td><td class='down'>7.70</td><td class='down'>6.13</td><td class='up'>9.96</td><td class='down'>22.06</td><td class='down'>13.22</td><td class='combo down'>4.81</td></tr><tr class='day' data-m='2026-11' hidden><td class='pin'>11-30</td><td class='down'>1.44</td><td class=''>—</td><td class='up'>6.63</td><td class=''>—</td><td class=''>—</td><td class='combo up'>1.83</td></tr>
+    <div class='list'><table><thead><tr><th class='pin'>일자</th><th class='sym'>종목1</th><th class='sym'>종목2</th><th class='sym'>종목3</th><th class='sym'>종목4</th><th class='sym'>종목5</th><th>통합 수익률</th></tr></thead><tbody><tr class='year'><td class='pin'>26년</td><td class='down'>12.70</td><td class='up'>4.92</td><td class='up'>708.85</td><td class='up'>35.79</td><td class='up'>15.04</td><td class='combo up'>329.16</td></tr><tr class='cum hi tog open' data-m='2026-12'><td class='pin'><span class='car'></span>26-12 누적</td><td class='down'>4.49</td><td class='up'>0.08</td><td class='down'>2.16</td><td class='down'>0.90</td><td class='down'>2.06</td><td class='combo down'>2.07</td></tr><tr class='day' data-m='2026-12'><td class='pin'>12-01</td><td class='down'>4.49</td><td class='up'>0.08</td><td class='down'>2.16</td><td class='down'>0.90</td><td class='down'>2.06</td><td class='combo down'>2.07</td></tr><tr class='cum past tog' data-m='2026-11'><td class='pin'><span class='car'></span>26-11 누적</td><td class='down'>7.70</td><td class='down'>6.13</td><td class='up'>9.96</td><td class='down'>22.06</td><td class='down'>13.22</td><td class='combo down'>4.81</td></tr><tr class='day' data-m='2026-11' hidden><td class='pin'>11-30</td><td class='down'>1.44</td><td class=''>—</td><td class='up'>6.63</td><td class=''>—</td><td class=''>—</td><td class='combo up'>1.83</td></tr>
 <tr class='day' data-m='2026-11' hidden><td class='pin'>11-27</td><td class='up'>0.56</td><td class='up'>1.60</td><td class='up'>3.53</td><td class=''>—</td><td class='down'>0.11</td><td class='combo up'>1.42</td></tr>
 <tr class='day' data-m='2026-11' hidden><td class='pin'>11-25</td><td class='up'>3.52</td><td class='down'>1.20</td><td class='down'>2.88</td><td class=''>—</td><td class='down'>0.63</td><td class='combo down'>0.62</td></tr>
 <tr class='day' data-m='2026-11' hidden><td class='pin'>11-24</td><td class='up'>4.51</td><td class='down'>0.63</td><td class='up'>7.21</td><td class=''>—</td><td class='up'>1.85</td><td class='combo up'>2.96</td></tr>
@@ -539,7 +560,6 @@
     
   </main>
   <script>
-
 
 (function () {
   var btn = document.getElementById("reload");
