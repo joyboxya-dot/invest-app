@@ -1,50 +1,39 @@
 {
-  "date": "2026-12-04",
-  "built_at": "2026-12-04 20:11",
+  "date": "2026-12-05",
+  "built_at": "2026-12-05 12:46",
   "timezone": "Asia/Seoul",
   "backend": "rss",
   "channels": [
     {
-      "board_summary": "12/04 기준, 후보 3건에서 장면·갈등·기괴 과학 축으로 3건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "board_summary": "12/05 기준, 후보 2건에서 장면·갈등·기괴 과학 축으로 2건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
       "items": [
         {
-          "item": "경찰, '심야소집 갑질 논란' DL그룹 회장 수사 착수‥고발인 조사",
-          "hook": "경찰, 심야소집 갑질 논란 DL그룹 회장 수사 착수‥고발인 조사",
-          "topic": "사건",
-          "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "MBC 뉴스",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IdWFyY2lqTlZPOWotR1VyNG1oejlQeEJDeG40Znd6bXMzeTNocWUtZjBLQWJQVGVmVHRydG1aWUpjVkxPZnBOUC1yMjhtQ0xOZDNJdlpPVnNIOVNXc0xJSUVSSWRxTjZSQnVvMlNvczRaa3lha2JR0gF3QVVfeXFMTTM2dmp4ZHdmTTI1MnVvYm9KQXI3WEdBeUZhbWFtVFIxTnViblJydEM5bjcyRjdocWFya0ZJUUVyS2luSTNqRDcyY2lsa3gxRWF5QVo0Zzc0S0RpRXVrdk5GYmstRG9PQnFxMGxzcDZLUEJQYVJuX2s?oc=5",
+          "item": "리설주에 꽈배기 ‘툭’ 제과점 찾고 요거트 맛본 김정은, 왜?[반도 앨리스]",
+          "hook": "리설주에 꽈배기 툭 제과점 찾고 요거트 맛본 김정은, 왜?",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "경향신문",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fMGVHM19CeGZ3WGEwRFJvMmktemtiemYwMl9SOElOcE9la1Vfa2NQdldPcGxNS21XSlBUSkROZExsTTBUV3BaRjNwT0MxbmxBR2RBZjhGaVV3UdIBX0FVX3lxTE9HcDlvOVNvZkpQLVpUOXF3Rkc4T0hYUFBWMk5kVXlYSTBjdWJGRnJSS2h4S2RVdzJEdVlreXZtVmZUWnpILWVwSDdPMmJPVks4MHhqVUFCZzZGaGppOGlN?oc=5",
           "source_date": "2026-12-04"
         },
         {
-          "item": "은퇴봉사동물 지원센터 3억, 동물의료정보통합관리시스템 39억 예산 확보",
-          "hook": "은퇴봉사동물 지원센터 3억, 동물의료정보통합관리시스템 39억 예산 확보",
-          "topic": "과학",
-          "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "데일리벳",
-          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TY2hVTlY3RDJ3Tl93OFNRYnNrSG11Mkp6TXBIVC0xQjdlcEh3SE5RTkN6N3p5U3d2c1BWbTF3cENRMnptZ2E5N21HMk9uZUtFTTZEUDh2RFo?oc=5",
-          "source_date": "2026-12-04"
-        },
-        {
-          "item": "자본시장 전권 쥔다는 '9인의 위원들'…첫발부터 논란",
-          "hook": "자본시장 전권 쥔다는 9인의 위원들…첫발부터 논란",
+          "item": "도쿄도지사, 중국인 전철역살인에 中겨냥 독설…차별발언 논란도",
+          "hook": "도쿄도지사, 중국인 전철역살인에 中겨냥 독설…차별발언 논란도",
           "topic": "이슈",
           "why": "특이해서 끝까지 보게 되는 소재.",
-          "source_name": "연합인포맥스",
-          "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvWDZhRnN5LXAyd25XWEFIRVozc3dIVk53TlJsZWx3OEdaZVFfUDBMZThsSVBjMFBTTlVBZkxRQ0QxUllFNS00N0tOM2NXZTNoT2x6OGR4T3ZNZTMzM3J5RnN0dHhDN3J0VUdGczB2alg?oc=5",
-          "source_date": "2026-12-04"
+          "source_name": "연합뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRVd4M19INm13V3o4OE1PVlRqNnBacFVrT1E4TzRoRE00dTYzdUVWU1dNT0xfSHV2QkpCT2toNzlINnpQNWhpa04teE9Cd2JRazRsdVVpbGhWV1YzMHFyNkJJaG1KaUs4RlJ3YlZnNE5WTlhGS0ZYQjhYMTNObmlYTQ?oc=5",
+          "source_date": "2026-12-05"
         }
       ],
       "top5": [
         1,
-        2,
-        3
+        2
       ],
       "buckets": {
         "domestic": [
           1,
-          2,
-          3
+          2
         ],
         "money": [],
         "tech": [],
@@ -57,49 +46,10 @@
       "format": "gunlimbo",
       "mode": "rss",
       "model": "",
-      "news_count": 3
+      "news_count": 2
     },
     {
-      "categories": [
-        {
-          "id": "incident",
-          "title": "⚠️ 사건·사고",
-          "items": [
-            {
-              "item": "\"박위한테 신고당해\"…KTX 낙상 사고 후 뜻밖의 근황",
-              "hook": "박위한테 신고당해…KTX 낙상 사고 후 뜻밖의 근황",
-              "topic": "사건",
-              "summary": "\"박위한테 신고당해\"…KTX 낙상 사고 후 뜻밖의 근황 \"박위한테 신고당해\"…KTX 낙상 사고 후 뜻밖의 근황    머니투데이",
-              "openings": [
-                "\"박위한테 신고당해\"…KTX 낙상 사고 후 뜻밖의 근황."
-              ],
-              "source_name": "머니투데이",
-              "source_date": "2026-12-04",
-              "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUcG9PZzR4OXhfeUNEYTBHdThQOGh1ZS0zckFyR0NkVDlDMmtveUVZS05hQ096WWF6eVVISU9PMHhMMHNsSlVMQmt4QU9iYVc2bzNwVzQ3V09tN3hfUXB2a3BSVndmVndkUXhrWS1aMkpYVGfSAXhBVV95cUxQeUlrVmtueWt4VDAyS01HM3NHMUlDUm9HcV95UUZEQ1BIOWgxbDhTNmJxMVhYeS1fNjdRMXBFUDIzRFVzVEVvQTlKRmxIM3BRTWpPNHdYYW54RE1aWVBDS1dGSlAwdEpCbDllUGItWUV1enR6cFdkX1A?oc=5",
-              "priority": "A"
-            }
-          ]
-        },
-        {
-          "id": "celeb",
-          "title": "🔥 유튜버·연예",
-          "items": [
-            {
-              "item": "박위, '자숙' 아닌 '흔적 지우기' 중이었나…\"논란 영상 삭제해\" 신고 들통[이슈S]",
-              "hook": "박위, 자숙 아닌 흔적 지우기 중이었나…논란 영상 삭제해 신고 들통",
-              "topic": "연예",
-              "summary": "박위, '자숙' 아닌 '흔적 지우기' 중이었나…\"논란 영상 삭제해\" 신고 들통[이슈S] 박위, '자숙' 아닌 '흔적 지우기' 중이었나…\"논란 영상 삭제해\" 신고 들통[이슈S]    SPOTV NEWS",
-              "openings": [
-                "박위, '자숙' 아닌 '흔적 지우기' 중이었나…\"논란 영상 삭제해\" 신고 들통[이슈S]."
-              ],
-              "source_name": "SPOTV NEWS",
-              "source_date": "2026-12-04",
-              "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yamE1R2t4U0YzU3UtRU5XazRtMFU2Y2R2cDhhTzZ5UHNHYTNhcnlhZnkybW1rbjdLdU5kV2VVSmFXcTljRUZZcEluUDVhVzYtQ2VxT21EOFdzVjAtU0k3ZEhGOEx6ZXg4cFpFYUxFeUU?oc=5",
-              "priority": "B"
-            }
-          ]
-        }
-      ],
+      "categories": [],
       "tips": {
         "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
         "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
@@ -111,7 +61,7 @@
       "format": "mix",
       "mode": "rss",
       "model": "",
-      "news_count": 4
+      "news_count": 3
     }
   ]
 }
