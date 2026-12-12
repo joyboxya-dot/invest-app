@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0c0c0e">
+<title>쇼츠 재료 · 2026-12-03</title>
+<style>
+:root { --bg:#0c0c0e; --fg:#f4f4f5; --muted:#a1a1aa; --line:#27272a; --ok:#34d399; }
+* { box-sizing:border-box; }
+html, body { height:100%; }
+body {
+  margin:0; display:flex; flex-direction:column; overflow:hidden;
+  font:12.5px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo",sans-serif;
+  background:var(--bg); color:var(--fg);
+}
+header {
+  flex:0 0 auto; display:flex; align-items:center; gap:.5rem;
+  padding:.28rem .45rem; border-bottom:1px solid var(--line);
+}
+h1 { font-size:.82rem; margin:0; font-weight:700; }
+select {
+  font:inherit; color:var(--fg); background:#18181b;
+  border:1px solid var(--line); border-radius:999px; padding:.08rem .5rem;
+}
+.board {
+  flex:1; min-height:0; display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+}
+.col {
+  min-width:0; min-height:0; display:flex; flex-direction:column;
+  border-right:1px solid var(--line);
+}
+.col:last-child { border-right:0; }
+.col h2 {
+  flex:0 0 auto; margin:0; padding:.28rem .45rem;
+  font-size:.78rem; font-weight:700; border-bottom:1px solid var(--line);
+}
+.list { flex:1; min-height:0; display:flex; flex-direction:column; }
+.row {
+  flex:1 1 0; min-height:0; display:flex; align-items:flex-start; gap:.28rem;
+  padding:.12rem .4rem; border-bottom:1px solid var(--line); cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.row:last-child { border-bottom:0; }
+.row:active, .row.copied { background:#1c1c1f; }
+.row.empty { cursor:default; }
+.row.empty .n { opacity:.35; }
+.n {
+  flex:0 0 1.05rem; color:var(--muted); font-variant-numeric:tabular-nums;
+  font-size:.7rem; padding-top:.05rem;
+}
+.tag {
+  flex:0 0 auto; color:#111; background:#fbbf24; font-size:.68rem; font-weight:750;
+  line-height:1.2; padding:.08rem .28rem; border-radius:4px; white-space:nowrap;
+  margin-top:.02rem;
+}
+.hook {
+  min-width:0; flex:1; overflow:hidden; font-weight:600; line-height:1.25;
+  word-break:keep-all; overflow-wrap:break-word;
+}
+.toast {
+  position:fixed; left:50%; bottom:.7rem; transform:translateX(-50%) translateY(140%);
+  background:#f4f4f5; color:#111; font-size:.75rem; font-weight:650;
+  padding:.28rem .7rem; border-radius:999px; pointer-events:none; transition:transform .16s;
+}
+.toast.show { transform:translateX(-50%) translateY(0); }
+</style>
+</head>
+<body data-date="2026-12-03">
+<header>
+  <h1>쇼츠 재료</h1>
+  <select id="archive" aria-label="날짜"><option value="2026-12-03" selected>2026-12-03</option><option value="2026-12-01">2026-12-01</option><option value="2026-11-30">2026-11-30</option><option value="2026-11-29">2026-11-29</option><option value="2026-11-28">2026-11-28</option><option value="2026-11-27">2026-11-27</option><option value="2026-11-26">2026-11-26</option><option value="2026-11-25">2026-11-25</option><option value="2026-11-24">2026-11-24</option><option value="2026-11-23">2026-11-23</option><option value="2026-11-22">2026-11-22</option><option value="2026-11-21">2026-11-21</option><option value="2026-11-20">2026-11-20</option><option value="2026-11-19">2026-11-19</option><option value="2026-11-18">2026-11-18</option><option value="2026-11-17">2026-11-17</option><option value="2026-11-16">2026-11-16</option><option value="2026-11-15">2026-11-15</option><option value="2026-11-14">2026-11-14</option><option value="2026-11-13">2026-11-13</option><option value="2026-11-12">2026-11-12</option><option value="2026-11-11">2026-11-11</option><option value="2026-11-10">2026-11-10</option><option value="2026-11-09">2026-11-09</option><option value="2026-11-08">2026-11-08</option><option value="2026-11-07">2026-11-07</option><option value="2026-11-06">2026-11-06</option><option value="2026-11-05">2026-11-05</option><option value="2026-11-04">2026-11-04</option><option value="2026-11-03">2026-11-03</option></select>
+</header>
+<div class="board"><section class="col"><h2>군림보</h2><div class="list"><div class="row" data-url="https://news.google.com/rss/articles/CBMidEFVX3lxTE5PVUo0dVowd2N4SHk0NEJzTXp6MWdkRlF0UXV3dzZvQUpOZG5iUXFVODdERFNnQmNrNjFpbjhWd1BHeVhRY2RnQ0NpNjJiTHljYklEemV5ZHlQYjJXMGNRS1BmVlFzN1lFc2s4QlRVYzltS19a?oc=5" role="button"><span class="n">1</span><span class="tag">북한</span><span class="hook">중국 ‘권력 심장부’ 첫 방문한 김정은…트럼프와 동급 예우</span></div><div class="row" data-url="https://news.google.com/rss/articles/CBMic0FVX3lxTE13Tm5uS3VNYWNqNzd0TFZqaFRTaXJleHlTcDBjMGoydzJ1eHQ2a3I2QTBfU1dCeTk5Q3BYTlVRa05qN1puMktOd0VIVldlUmdEcFU1VjlnVFVfN1BfUllGRmdlZmRIelI3ZkU3eXdXZG5qNmPSAWZBVV95cUxOb3BRb2tSV25od29WZ053TExkY2dhaDdqVVA0Z2ptdThycUxGUVZSaVAtbUF6bFlUSThoMXZFaWlDSTF3d2huOUYxT0ZYcXhMZGY5VElyS2wtN2luUHJGLUxJUFhHRlE?oc=5" role="button"><span class="n">2</span><span class="tag">사건</span><span class="hook">“엄마 놔줘” 경찰 때리는 딸…불법주차에 강압적 체포 논란도</span></div><div class="row" data-url="https://news.google.com/rss/articles/CBMid0FVX3lxTE1QTW9xWWQtekdoaG9SbkkxZzhCV3BJM1BTRzlXUjdlRU9ZdlBNSm5CdkhmQlI4Y0hJVllRRFhyNnc2VkpRcWFyMmNYRWxJa0xxTDk1U1dVTjR4eld4S0lCRzA3WjN3c2NxTFNBdEY5ZHFheTV5Q3pn0gFmQVVfeXFMTWxtNGRyQW5KSGxDZlhKaXJNUEFuYWhkOXZtc0pGZWRpcTVxdzJxdGh6RjNiSnBWU0tDOF9yMWd6T1ExRTExaHdGeFo2RC1ydzUxcmcxbHBNMEpONDBSYndGLVBzZTJ3?oc=5" role="button"><span class="n">3</span><span class="tag">북한</span><span class="hook">김정은 방중에 ‘1호 러시아 통역관’ 동행 확인…푸틴과 통화하나</span></div><div class="row" data-url="https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4NzRVLWVkZGpBQVBiMWZVOUFMRGdKR01LWmZiWFNzbFF0Z2p0Q1pJakFpRXZmU2E3X2JjTDludVVDUU9jd0VTWFAzR19rbi1zX0FBeWZLZkVEcC16a3U0dF9wNA?oc=5" role="button"><span class="n">4</span><span class="tag">사건</span><span class="hook">클로드 답변 불만에 ‘본사 폭파’ 쓴 한국인 남성…FBI 거쳐 경찰 들이닥쳤다</span></div><div class="row" data-url="https://news.google.com/rss/articles/CBMikAFBVV95cUxOR2l6d1hqSkRQZmNoa3VRVEplZVh5SmpFcUFzZ1RKbFZqVy1oQUVPZjdrRGkzZW85LUJUVzkwOHA1TS0yZHZaeWJjUDJwMTJzQVZKNGpPQzJYWmxhbHFXYW15bUlwMjBQeGU2RmpiSjRXZlRlS2hQV2pJZDZybXQwaklFUGxHUHBjazdfeHRpaHY?oc=5" role="button"><span class="n">5</span><span class="tag">사건</span><span class="hook">[단독] 경찰, 정원오 前 서울시장 후보 ‘칸쿤 출장 의혹’ 무혐의 종결</span></div><div class="row" data-url="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9icGp2am1BeTFtQWswQy02bXpDU1cyY3ZBc3JET0M2U0JOZVBLMWRoNnFlbUpKaUcyUWZKcjRFQ0d4a0RmZWdCMm5LRUY0ZTJkbUh4dEhCaFVhaXc?oc=5" role="button"><span class="n">6</span><span class="tag">사건</span><span class="hook">[단독] 경찰, ‘이중 투표 유도혐의’ 박운기 서울 서대문구청장 송치</span></div><div class="row" data-url="https://news.google.com/rss/articles/CBMiigFBVV95cUxOYW1uZlRpNE4wMHlQNnNWb1AwcUN1UnQ2WnJaWmwyVjNDSVFYb3BOVENXT2FPaE40cC1VTVhmUWtSV0JveUM2NUU3allQd0wwTUg5OHphc1JuV0Rmc0NkTjRpY0gtcHpZUFRqcGZXS3NYXzVkdnNLd1Q4elMtOUxBd0JGQUtqUFFCdmfSAZ4BQVVfeXFMTTdlSWlWRnRwMjYyWVpMTFZYQlhEeHpsczQ2a19EVTljcVlfbEc0d2hxNUZFMmxyYnJQRldwaUM1WTBYb1h6TVhobnZ2LTVUM0FSbldBeGNVelZuMzZmSURONElTYXZLdzVONHJtdzNwOXlybm1OdGczaWllOHR1Y3Z5Y1IwaUZrQ0RzY1FBYWhsdG1jZWU3YWVZOVJYY0E?oc=5" role="button"><span class="n">7</span><span class="tag">사건</span><span class="hook">경찰, ‘심야 소집 갑질’ 이해욱 DL그룹 회장 수사 착수…강서서 배당</span></div><div class="row empty"><span class="n">8</span><span class="hook"></span></div><div class="row empty"><span class="n">9</span><span class="hook"></span></div><div class="row empty"><span class="n">10</span><span class="hook"></span></div><div class="row empty"><span class="n">11</span><span class="hook"></span></div><div class="row empty"><span class="n">12</span><span class="hook"></span></div></div></section><section class="col"><h2>뇌전구</h2><div class="list"><div class="row" data-url="https://news.google.com/rss/articles/CBMid0FVX3lxTFAwM3FyYzVOSm0tNnVZZ2NOT3JZdUFLNTZjSk5oV3ZkclVQVTlfakVrSG90R1BqRDFLaGw5YmFXNFFnR1BHbklHXzJ4WUlIb05CdU5IcnRERVJSM0R2QmxXZ2tLV29WMVFfWGI4a3lsbjhRT0gwRm1v?oc=5" role="button"><span class="n">1</span><span class="tag">연예</span><span class="hook">남편 박위 논란에 하차설까지…송지은, 44일 만의 복귀 근황</span></div><div class="row" data-url="https://news.google.com/rss/articles/CBMiakFVX3lxTE1FcWgxMDd4dF9oYzRoLWY4Y19BRzVoRFRhOVhKX3hsR0l4TW4xRGItaFZJVlFTSlBqWURVX0pWYk1zZGVFVEcxbWxKM09Wbm9jQlZwaTFKODdIdmtncUdCa2dCSXlXV0hVTGc?oc=5" role="button"><span class="n">2</span><span class="tag">연예</span><span class="hook">&#x27;KTX 논란 후 활동 중단&#x27; 박위, 저작권 신고로 논란… 무슨 일?</span></div><div class="row" data-url="https://news.google.com/rss/articles/CBMic0FVX3lxTFBtWTRELXI0NlVOOExBNzEteDZicWhORzAzZHAzWWNESWhObWJzemdhVG5wLUUyVzBTdy1PMlM1MEE2U2JaZmRlOTVJdFl3VXBCTWFzYklBb2tiVU8xNWtOdjVPS0dvaVNuQ1RRNEVCNGluMEHSAXhBVV95cUxPVXdEYWNfU001MllEVGY5TEt0SXZ1ZWRSUmNqTmcwYmdMYWM0RGNPckhHWHdZNzd1dVdYOUZ0TVNaYWJfZFRvQTN5R05oZ08xd3h0eDc4S1hnWWtNQmE1YjZRamJRaE1uVFF6Y05hRnZZX2tEWklrbFk?oc=5" role="button"><span class="n">3</span><span class="tag">사건</span><span class="hook">&#x27;유 퀴즈&#x27; 베스티, &quot;마지막 정산서에 마이너스 1억&quot;...해체 후 마주한 현실에 충격</span></div><div class="row empty"><span class="n">4</span><span class="hook"></span></div><div class="row empty"><span class="n">5</span><span class="hook"></span></div><div class="row empty"><span class="n">6</span><span class="hook"></span></div><div class="row empty"><span class="n">7</span><span class="hook"></span></div><div class="row empty"><span class="n">8</span><span class="hook"></span></div><div class="row empty"><span class="n">9</span><span class="hook"></span></div><div class="row empty"><span class="n">10</span><span class="hook"></span></div><div class="row empty"><span class="n">11</span><span class="hook"></span></div><div class="row empty"><span class="n">12</span><span class="hook"></span></div></div></section></div>
+<div class="toast" id="toast">링크 복사됨</div>
+<script>
+const DATE = document.body.dataset.date;
+fetch("archive.json").then(r => r.json()).then(dates => {
+  const sel = document.getElementById("archive");
+  const latest = dates[0];
+  sel.innerHTML = dates.map(d => {
+    const selAttr = d === DATE ? " selected" : "";
+    return '<option value="'+d+'"'+selAttr+'>'+d+'</option>';
+  }).join("");
+  sel.onchange = () => {
+    const d = sel.value;
+    location.href = (d === latest) ? "index.html" : (d + ".html");
+  };
+}).catch(() => {});
+const toastEl = document.getElementById("toast");
+let toastTimer;
+function toast() {
+  toastEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove("show"), 900);
+}
+document.querySelectorAll(".row[data-url]").forEach(row => {
+  row.addEventListener("click", async () => {
+    const url = row.getAttribute("data-url");
+    if (!url) return;
+    await navigator.clipboard.writeText(url);
+    row.classList.add("copied");
+    setTimeout(() => row.classList.remove("copied"), 500);
+    toast();
+  });
+});
+function linePx(el) {
+  const cs = getComputedStyle(el);
+  if (cs.lineHeight.endsWith("px")) return parseFloat(cs.lineHeight);
+  return parseFloat(cs.fontSize) * 1.25;
+}
+function fitHooks() {
+  document.querySelectorAll(".hook").forEach(el => {
+    el.style.display = "block";
+    el.style.webkitLineClamp = "unset";
+    if (el.scrollHeight <= el.clientHeight + 1) return;
+    const n = Math.max(1, Math.floor(el.clientHeight / linePx(el)));
+    el.style.display = "-webkit-box";
+    el.style.webkitBoxOrient = "vertical";
+    el.style.webkitLineClamp = String(n);
+  });
+}
+window.addEventListener("resize", fitHooks);
+requestAnimationFrame(fitHooks);
+</script>
+</body>
+</html>

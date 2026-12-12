@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-05",
+  "built_at": "2026-12-05 12:46",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/05 기준, 후보 2건에서 장면·갈등·기괴 과학 축으로 2건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "리설주에 꽈배기 ‘툭’ 제과점 찾고 요거트 맛본 김정은, 왜?[반도 앨리스]",
+          "hook": "리설주에 꽈배기 툭 제과점 찾고 요거트 맛본 김정은, 왜?",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "경향신문",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fMGVHM19CeGZ3WGEwRFJvMmktemtiemYwMl9SOElOcE9la1Vfa2NQdldPcGxNS21XSlBUSkROZExsTTBUV3BaRjNwT0MxbmxBR2RBZjhGaVV3UdIBX0FVX3lxTE9HcDlvOVNvZkpQLVpUOXF3Rkc4T0hYUFBWMk5kVXlYSTBjdWJGRnJSS2h4S2RVdzJEdVlreXZtVmZUWnpILWVwSDdPMmJPVks4MHhqVUFCZzZGaGppOGlN?oc=5",
+          "source_date": "2026-12-04"
+        },
+        {
+          "item": "도쿄도지사, 중국인 전철역살인에 中겨냥 독설…차별발언 논란도",
+          "hook": "도쿄도지사, 중국인 전철역살인에 中겨냥 독설…차별발언 논란도",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "연합뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRVd4M19INm13V3o4OE1PVlRqNnBacFVrT1E4TzRoRE00dTYzdUVWU1dNT0xfSHV2QkpCT2toNzlINnpQNWhpa04teE9Cd2JRazRsdVVpbGhWV1YzMHFyNkJJaG1KaUs4RlJ3YlZnNE5WTlhGS0ZYQjhYMTNObmlYTQ?oc=5",
+          "source_date": "2026-12-05"
+        }
+      ],
+      "top5": [
+        1,
+        2
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 2
+    },
+    {
+      "categories": [],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 3
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-12",
+  "built_at": "2026-12-12 20:56",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/12 기준, 후보 6건에서 장면·갈등·기괴 과학 축으로 6건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "경찰, '3명 사상' 약수역 돌진사고 운전자 구속영장 신청",
+          "hook": "경찰, 3명 사상 약수역 돌진사고 운전자 구속영장 신청",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NVGtTcm55MFcyMHRQenFiSjdPVjJMOXpYdGxVYzlQN292VFJkVThvRzA3XzFua2NSY2p3M00zRzBHSVN0d0YtVDN0WFdqNkItdDhsbWd1SzJReWdTcTN1NFFlMkh0UFZHZ1pRNVA1Qmlhc3pUOFhnRtIBeEFVX3lxTE1tMm43VkdSVFNvdXVsby1kNUYzTENOVm1EZlo3Ui1RZDF1UVlkaFYtZmR0dmpxSWJnMGVERUE4MHdvc2RsUkI1SGVFX2MzZzk2YWFVeGQ0WDRWcmtLQ0FkMzIxOHJCLWd3Q3pIUGhRLUpHVDNMLU5Hdg?oc=5",
+          "source_date": "2026-12-12"
+        },
+        {
+          "item": "갱단 박멸한 ‘다크 히어로’ 부켈레…인권 침해 논란에 곤혹 [지금뉴스]",
+          "hook": "갱단 박멸한 다크 히어로 부켈레…인권 침해 논란에 곤혹",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0TWN3LXhrQVNHZWxYcGZLcWlqM2dFVjhrTERBYmk0QTRhNWt4cm5jTUh0dW5hWnVmbTV2SHB2S3l5SGt1N2p1V01uZFZPdHRDaDR4Xzk1QWxRWFU?oc=5",
+          "source_date": "2026-12-12"
+        },
+        {
+          "item": "“훈련이 아니라 이지메 같았다” 日장교 사망 사고 논란",
+          "hook": "훈련이 아니라 이지메 같았다 日장교 사망 사고 논란",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "국민일보",
+          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81Z3lnWDNIMU01b0ZfUXNzR3lqcVZSb1NqallCejdpVVY1Mi1FMGYzN2NRUWcwTlJCQlJmTlNQcUtKS1pkSmRHckZHMGVtWVRCZy1BVHRmaGU?oc=5",
+          "source_date": "2026-12-12"
+        },
+        {
+          "item": "한준호가 외교 성과로 내세운 中 합작사업…모기업 스카이워스 안보 논란",
+          "hook": "한준호가 외교 성과로 내세운 中 합작사업…모기업 스카이워스 안보 논란",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "Chosunbiz",
+          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaVJEczZ6Z21KNWEzOWZzSjJvbTd4YkRGUEFNdW00SDliQi1HLWN6MXh4Qk5lTnpwTDN6VVZRV0tPSzg3M09PRE5yNXoxZVk2UTJabE5fNzU5OVdteTNMWkl1MFYtSjh1Sk9WSUJCVnY2eXRJOE5ManNJZ0ZZeVpRRmR0S25aN2ZQd3pUdFRjWdIBowFBVV95cUxQYlh2YmhlYXVfUDZ0NG5EekQ2dkQzVTBQYjlHd21wa3FYN3lVdzVoWFNDZTZoSGxrU3RqWGVWRWNQOFBDckFsR0x4d2NnZl9NN0U0RUh3SEo1V0trcXJGbFJaVVZIUXg0bVcwSDhMU0cwMC1SOUM5NXUyVmJRckRvM1d6dlctWG5oLTluX3pFaEcyNDZoeWpwa180SkpVZUNfcEVB?oc=5",
+          "source_date": "2026-12-12"
+        },
+        {
+          "item": "DL이앤씨 ‘한밤 소집’ 이전엔 현실판 김 부장 있었다",
+          "hook": "DL이앤씨 한밤 소집 이전엔 현실판 김 부장 있었다",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51RVhuRjNQZVdjVmljQk45WHdmbmNOU0stYmEycnZOMzlGS2lodUkzc204TGdhZ09MR3RScU1aanU2cW0xU0tJTWxPZDRZdzFnWURnaHF3bE9yNkk?oc=5",
+          "source_date": "2026-12-12"
+        },
+        {
+          "item": "가평 금은방서 3천만 원어치 귀금속 훔친 50대 남성 검거‥경찰 \"여죄 조사 중\"",
+          "hook": "가평 금은방서 3천만 원어치 귀금속 훔친 50대 남성 검거‥경찰 여죄 조사 중",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrRlIyejNuUUxQU09QUldsa3ZXZjR3TDJfLVBIV3JKRGxBNE9RejdTajFSWjVuVlFmRjcwd1BuSHV3dVdBTkJUMk9aczV0NXMtaDVWSWVSaGhLMkxjSUlNX3E4aHNSWkNyM0ZWZFNuOGpuc1ZTOC03atIBeEFVX3lxTE5LYTRoYlFpVDV6ZVpxMDJkV0ZtVVl1a2pERllGazlIVjJ6YzVmdUkwMWlsVDBkai05VjlzdElSczVULU1DejllNG9PU0d0WFZnOGp1UWZiREtDc3hyNTMzd0F2S1kxbk5lUXRfNElDMThtMVFUQmh3cg?oc=5",
+          "source_date": "2026-12-12"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 6
+    },
+    {
+      "categories": [
+        {
+          "id": "celeb",
+          "title": "🔥 유튜버·연예",
+          "items": [
+            {
+              "item": "빚 7억에 배달 알바까지…'KBS 퇴사' 아나운서 충격 근황",
+              "hook": "빚 7억에 배달 알바까지…KBS 퇴사 아나운서 충격 근황",
+              "topic": "연예",
+              "summary": "빚 7억에 배달 알바까지…'KBS 퇴사' 아나운서 충격 근황 빚 7억에 배달 알바까지…'KBS 퇴사' 아나운서 충격 근황    한국경제    KBS 아나 출신 김선근, 퇴사 후 빚 7억 떠안은 근황    뉴시스    'KBS 아나운서' 출신 김선근, 퇴사 후 빚 7억에 이혼 위기까지 간 사연    뉴스1    \"전현무처럼 될 줄 알았는데\"..KBS 출신 아나운서, 퇴사 후 7억 빚더미 앉았다    Chosunbiz    8,900만 원이라더니 빚 7억…김선근, 이혼 위기 딛고 KBS 문 두드렸다    매일경제",
+              "openings": [
+                "빚 7억에 배달 알바까지…'KBS 퇴사' 아나운서 충격 근황."
+              ],
+              "source_name": "한국경제",
+              "source_date": "2026-12-12",
+              "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81ZXJFbWI4dGdnSHZoV2pxejhvNUVvU3lxY0p5YkdFZzJDSnIzNEhtMnJIc09NenFPMkJBV3R4WjNSTzNhTEE0eGNHZDZaMTNaaVVTaWw4bjdQdw?oc=5",
+              "priority": "A"
+            },
+            {
+              "item": "영화 ‘업’ 현실판…풍선 600개 달고 집이 두둥실",
+              "hook": "영화 업 현실판…풍선 600개 달고 집이 두둥실",
+              "topic": "연예",
+              "summary": "영화 ‘업’ 현실판…풍선 600개 달고 집이 두둥실 영화 ‘업’ 현실판…풍선 600개 달고 집이 두둥실    JTBC    영화 ‘업’이 현실로? 풍선 수백 개 단 집 한 채가 ‘둥실’ [이런뉴스]    KBS 뉴스    풍선 600개 달고 하늘로…픽사 애니메이션 ‘업’ 현실이 됐다    동아일보    풍선 600개로 집 띄운 유튜버…영화 ‘업’ 재현에 세계기록 도전까지    경기일보    풍선 600개 달고 하늘로 두둥실…\"영화도 AI도 아니네\" 기어이 현실로 만든 이 사람    아시아경제",
+              "openings": [
+                "영화 ‘업’ 현실판…풍선 600개 달고 집이 두둥실."
+              ],
+              "source_name": "JTBC",
+              "source_date": "2026-12-12",
+              "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuYkZ5UlhFRnVIcnZ2QnBwRnFwUlBHQ2JrcEhERFF1MldzZ0pWbFNHbmlBejRmdmYwZHpZbHk2UjE3NENWbTVLSEt0by10Y3lZMk10aA?oc=5",
+              "priority": "B"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 8
+    }
+  ]
+}

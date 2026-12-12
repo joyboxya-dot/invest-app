@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-11",
+  "built_at": "2026-12-11 20:43",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/11 기준, 후보 5건에서 장면·갈등·기괴 과학 축으로 5건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "이 대통령 “자력방위 하고도 남아”…미 전략자산 보도 논란 겨냥",
+          "hook": "이 대통령 자력방위 하고도 남아…미 전략자산 보도 논란 겨냥",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44S3VXb1VOTkZCZm43cHcwekJLTlE5T2ptSUZEWVZ5d2NfZ2pZbXZWTUF5QlJyX2RDdGhoMjEwT3VSZDFhMkx5Um04ZlF0bFdNSXp5dWZoTVQzamp4TGFmcHpUbzFpaXhpUVE4?oc=5",
+          "source_date": "2026-12-11"
+        },
+        {
+          "item": "경력 거짓 과장 논란 한준호, 제주 명예도민 됐다",
+          "hook": "경력 거짓 과장 논란 한준호, 제주 명예도민 됐다",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "조선일보",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS0tYd0ZsNmk1ZDQ5TWNlY1pRaHVCal96RVg5OUxMOGRZdGdRc2prOE9iR3A4RFpSNFdkMW85eGh3RThabWZQQndmekZzT21lLTJiTzY2MkpuMUdIYzNWYWNENDdHZjFKVUJZQXlSYkJIZU9mOXFNMjRyRHFpbFFsaXRlSG91Zw?oc=5",
+          "source_date": "2026-12-11"
+        },
+        {
+          "item": "[단독] 광명시 홈페이지 가면 고가 AI 모델이 공짜?…‘광쫀쿠’ 논란",
+          "hook": "광명시 홈페이지 가면 고가 AI 모델이 공짜?…광쫀쿠 논란",
+          "topic": "AI",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "바이라인네트워크",
+          "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpUWpXczRoQ0QyUE5xWW1SRG1WOFNnM1pxR0daaUhqSldpU0JDZ3I0LTNzc0xmUnZBUWMyR2V2VXhzUkhJOTJGVkt3?oc=5",
+          "source_date": "2026-12-11"
+        },
+        {
+          "item": "경찰 “‘내신냥이’ 부정행위 의혹 허위로 판단”",
+          "hook": "경찰 내신냥이 부정행위 의혹 허위로 판단",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMaG5DMHUxVGVvdFFCcWYxaFdiRDhhekQtYUpvRUlJNXJydFBZU01IV2lYZUZud2xIamROUDNSVkZ4Ym53M2J2dFJ4MVZKODJtVU1EaU9KM1g2SEE?oc=5",
+          "source_date": "2026-12-11"
+        },
+        {
+          "item": "'보호비 명목' 상납금 안 주면 폭행에 협박‥경찰, '장안파' 조직원 등 18명 검거",
+          "hook": "보호비 명목 상납금 안 주면 폭행에 협박‥경찰, 장안파 조직원 등 18명 검거",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COE1xMEZFdDF5Mi1PTUxPaEZUSzRrdmlvQVdNaDFuVmN2aEwxSk9VR1BOOWtUZzhKVGhlWW9BU2cwQmNvMVREUWgzbkQwX0VkeVlLSU5MbUl0Z2RQV3lBa0FtTExnNk9lbGZTN3JXaU15Yl84UGpr0gF3QVVfeXFMTUdldEhhN0lxTWxMUzh3Z0xGMWNqU2lubWNaTWJfbmk1TkJQMzBmWFZROHJJQmVyOVNreVBOS1JDU3YyY0hRcUhISDhXVWFlbUhTV0dDU3ZaYVJBTWtHMDhqdHR2UDNVV2VDck9wNUdLWXVkbWd0d28?oc=5",
+          "source_date": "2026-12-11"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "money": [],
+        "tech": [
+          3
+        ],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 5
+    },
+    {
+      "categories": [
+        {
+          "id": "celeb",
+          "title": "🔥 유튜버·연예",
+          "items": [
+            {
+              "item": "‘故서희원 사별’ 구준엽, 근황 공개됐다..14kg 빠지더니 눈물만 ‘강원래도 오열’",
+              "hook": "故서희원 사별 구준엽, 근황 공개됐다..14kg 빠지더니 눈물만 강원래도 오열",
+              "topic": "연예",
+              "summary": "‘故서희원 사별’ 구준엽, 근황 공개됐다..14kg 빠지더니 눈물만 ‘강원래도 오열’ ‘故서희원 사별’ 구준엽, 근황 공개됐다..14kg 빠지더니 눈물만 ‘강원래도 오열’    조선일보    근육 사라질 만큼 야윈 구준엽, 30년 절친 강원래·홍록기 앞에서 끝내 오열 [소셜in]    iMBC 연예    故서희원 떠나보낸 구준엽, 수척해진 근황…절친 앞 눈물    머니투데이    구준엽, 故서희원 떠나보내고 30년 친구 앞에서 눈물    뉴시스    故 서희원 떠나보낸 구준엽…30년 지기 홍록기 만나 쏟아낸 눈물    파이낸셜뉴스",
+              "openings": [
+                "‘故서희원 사별’ 구준엽, 근황 공개됐다..14kg 빠지더니 눈물만 ‘강원래도 오열’."
+              ],
+              "source_name": "조선일보",
+              "source_date": "2026-12-11",
+              "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWRCbnNKQ2ZaVjZYdGlsZklPM2J3RFZzS2NfRldKbE5LNzJfVmprMFotdmkzWnZPWEhSeHh6YUxqR2IzZE9TMU9mU0N4M2tzZk91XzdkSXZRdGxFTlZ2OGJ0S25Tb2E5dGRDeFNkSDZyejFtbC1GUUt2WVpmOFNFcFkxMkUwQWFuMkk1N3NyNA?oc=5",
+              "priority": "A"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 8
+    }
+  ]
+}

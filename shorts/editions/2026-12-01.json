@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-01",
+  "built_at": "2026-12-01 20:06",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/01 기준, 후보 7건에서 장면·갈등·기괴 과학 축으로 7건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "경찰, 한양대 논술 초소형카메라 20대 수험생 구속영장 신청",
+          "hook": "경찰, 한양대 논술 초소형카메라 20대 수험생 구속영장 신청",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZeEpWV25PdTg1aHI3dG9BOG9YNzk0dUlvbkhwdW9mUlVlTS1WaVRsZWJGVUN0V0lEMVFOTGhPek01bFdCcm9zcTlkMjkwOVNiZkcxUFZWRnpNZHRLSl9EQUVGQVN6dWJLWE9nRzBncTQ4cy16SzNZ0gF3QVVfeXFMT1Z5MlU5dUduMU5YRElGUklJbTAwclpLdWNWZTF4MV9mdFNiU2tFdWtqUmJTY0JEU2djaHk1ZE1ZTWNLTVUwQmpMbC1lcHhFMGg0d2wwdFBIMlhwQ2xtVDJkWl9aNGxyRzRiUDBSUjh0OTJIZ053UHc?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "[속보] 중 “시진핑-김정은 국빈 환영식 후 정상회담 시작”",
+          "hook": "중 시진핑-김정은 국빈 환영식 후 정상회담 시작",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNDVoRTRmTU9XWnF3UFRhSGtWRnlfODZpZ3RaMllVeTBEUTlTVEw0anI1ZHZ6bFJVRS1nS0EzZXBRdzN3Ukc1M05iU21Ybl9hWFNVNVlQeThLbmNuRS1VbmNyZXRsRW40Ny1MWGpQRGR4TXY3dC1lMFVfbng1eE9ZVjVn?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "“김정은, 미국의 추가 양보 기대하고 지난달 북·미회담 거절했을 수도”…일 전문가 분석",
+          "hook": "김정은, 미국의 추가 양보 기대하고 지난달 북·미회담 거절했을 수도…일 전문가 분석",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "경향신문",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fbHZLLVBSQ3lRY05BZVYtRTVhTjlZQnN2cWJyUnJMVVF2RHJ0bmVTWkhUeU01cFB3TGdTT2sxeEFweGxfdUVvV1BySzhVQkFnQUlGWV8za1RDZ9IBX0FVX3lxTE54Q29qMTduaEpSNlNSSHozbXRLVGx6cXRZODhsS3k3U2hrOFd2LU5uODVXNzV2RGRJeXJ1RGhxYkc2MFBBUWliYkpnODBMM29FSHBmRWU4bTFWRm0yZXN3?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "단독 노동부, '이해욱 갑질 논란' DL이앤씨 본사 기획감독 착수",
+          "hook": "단독 노동부, 이해욱 갑질 논란 DL이앤씨 본사 기획감독 착수",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "YTN",
+          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZFFQa2J6ZGY3aUo4R21KM1JkbF8yWXVIVUZfNW5PZ0lGRXZ2Y0JDdExIbUJfWTdpRnNFR0tqa1JuNmhkaXROclZDUzQtc0oxTGZsUHJGcXdyb2xzdHc?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "중수청·경찰 합동 ‘내란특수본’ 공식 출범…종료 기한 없이 활동",
+          "hook": "중수청·경찰 합동 내란특수본 공식 출범…종료 기한 없이 활동",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NT0hBMlN3UGpwTlJ1WlJ5Y1M1b2REME1kZGN1aU5YMi1ZaTJvZ1AyNkVVT3owUXpNUUF6WGNyelBCTkJMamRfZFdzc3l3NHhWcl9LYmIyREw3RzE0WWhfVk9wT3ROSzNhT3Z5eWlkNVRxQQ?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "경찰, 김상욱 울산시장 선거법 사건 모두 불송치 결정",
+          "hook": "경찰, 김상욱 울산시장 선거법 사건 모두 불송치 결정",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "조선일보",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDJTVEVZWGJHdHJ2TGFibE5VWmNQVG1aZDNaWHl4UExGUnAxRXNpamFIakM5d1h6UHo5aERVOWdXREpXY2wtZWEwLUR6QjNwQTkzLUJwSldEVE5xUVFOZEhmRXFrRzExMXI3Tzl5dmhncVRpNWd3dGVUYkZQcTh3TndZNExFQQ?oc=5",
+          "source_date": "2026-12-01"
+        },
+        {
+          "item": "경찰, 오세훈 '허위사실 공표' 불송치‥\"기억·인식에 근거한 발언 해석가능\"",
+          "hook": "경찰, 오세훈 허위사실 공표 불송치‥기억·인식에 근거한 발언 해석가능",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiRVVJRkQ4NUxkMmNJUS1SSURyS2VGRDNLZnhfUHRTR0NkR3J1UmNKQWVkRHlGOGtMaVhFTEFjX1RSVDNNUVNmR2RBOXRpVS1kWkZXT1RBS2tpZlFfc1o4Q0ZxWEhtMUVxUnpwMlN1emtNUXB0c25F0gF3QVVfeXFMUHVJbnVyZFhmc0JzaE9mNVkzdEZpMGZSbDdySm9oQmU5YkFHUHpmM2V1VlpINnhtT2RIOTZmY0Q5YlBzRkFjU0o3SG1rSFhqQVVtdnB3NmVyU3J0NXBuRjd3bEV3ZFJOcFhOYTJWS3FoUUJreWRmWWc?oc=5",
+          "source_date": "2026-12-01"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 7
+    },
+    {
+      "categories": [
+        {
+          "id": "celeb",
+          "title": "🔥 유튜버·연예",
+          "items": [
+            {
+              "item": "'저작권 침해' 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필)",
+              "hook": "저작권 침해 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필)",
+              "topic": "연예",
+              "summary": "'저작권 침해' 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필) '저작권 침해' 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필)    아티브뉴스",
+              "openings": [
+                "'저작권 침해' 김준표 나락 논란 직후 인스타 심각한 근황..유튜브 채널 운명은? (디시, 프로필)."
+              ],
+              "source_name": "아티브뉴스",
+              "source_date": "2026-12-01",
+              "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vbWJHMjBmMTZ1bEQtNzVGcVk1VTRMLUJnUlFhSEY1TzgzU0VCdlFMcTg3R2Z4YlQwdEUwSVRLdmNXMnVaYUdVdi01djRRWnRtakliWVdiNU4xY3ViZDhxU0xfMklGT1BpaUN2RExR?oc=5",
+              "priority": "A"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 4
+    }
+  ]
+}

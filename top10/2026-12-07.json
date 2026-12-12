@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-07",
+  "asof": "2026-12-07",
+  "built_at": "2026-12-08 07:54",
+  "pinned_id": "mom_only_flat20_buynew_sr_t10_lb15_vix25nb_ss20_stoptopup25_rate_pause_b_sd7_h1neg3_secqqq5_lagm1n42p20_div60p3b40_top5_penult_sp500",
+  "universe_n": 500,
+  "pool_n": 500,
+  "lookback_months": 3,
+  "min_lookback_ret": 0.15,
+  "top_n": 10,
+  "rows": [
+    {
+      "rank": 1,
+      "symbol": "MRNA",
+      "name": "Moderna",
+      "mom_ret": 0.8413027241282087,
+      "day_ret": 0.01993375852035406,
+      "in_holdings": true,
+      "live_slot": true
+    },
+    {
+      "rank": 2,
+      "symbol": "PTC",
+      "name": "PTC Inc.",
+      "mom_ret": 0.47170946421678694,
+      "day_ret": -0.0019338670881042797,
+      "in_holdings": false,
+      "live_slot": true
+    },
+    {
+      "rank": 3,
+      "symbol": "ACN",
+      "name": "Accenture",
+      "mom_ret": 0.3960737781987185,
+      "day_ret": -0.033823043952066145,
+      "in_holdings": true,
+      "live_slot": true
+    },
+    {
+      "rank": 4,
+      "symbol": "BIIB",
+      "name": "Biogen",
+      "mom_ret": 0.3881881893382353,
+      "day_ret": -0.021721888057753658,
+      "in_holdings": false,
+      "live_slot": true
+    },
+    {
+      "rank": 5,
+      "symbol": "IDXX",
+      "name": "Idexx Laboratories",
+      "mom_ret": 0.38094226281663723,
+      "day_ret": -0.003661499787694922,
+      "in_holdings": true,
+      "live_slot": true
+    },
+    {
+      "rank": 6,
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "mom_ret": 0.3506439545665019,
+      "day_ret": -0.02458149431689305,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 7,
+      "symbol": "CBOE",
+      "name": "Cboe Global Markets",
+      "mom_ret": 0.31067977264777236,
+      "day_ret": 0.03305047545770212,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 8,
+      "symbol": "MAR",
+      "name": "Marriott International",
+      "mom_ret": 0.29733597078656393,
+      "day_ret": 0.00659529714907392,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 9,
+      "symbol": "MTD",
+      "name": "Mettler Toledo",
+      "mom_ret": 0.2855029994492875,
+      "day_ret": -0.004213539755049012,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 10,
+      "symbol": "CDW",
+      "name": "CDW Corporation",
+      "mom_ret": 0.27910797049107683,
+      "day_ret": 0.0002716875453900869,
+      "in_holdings": false,
+      "live_slot": false
+    }
+  ],
+  "note": "핀 규칙 동일: 매매시점 시총500 · 3M 모멘텀 · 룩백≥15% · Top10 (실매매는 Top5)"
+}

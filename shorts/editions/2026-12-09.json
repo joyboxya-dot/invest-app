@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-09",
+  "built_at": "2026-12-09 16:01",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/09 기준, 후보 6건에서 장면·갈등·기괴 과학 축으로 6건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "트럼프 만날 이유 없다?… 美 패권 몰락에 베팅한 김정은",
+          "hook": "트럼프 만날 이유 없다?… 美 패권 몰락에 베팅한 김정은",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "샌드타임즈",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkY2toNlZZNlp6OHNaSENsbzdZbTZSWHlsTXZ2MWg3WGRiQW1mM3c4cklFUDVfRlNUSHZGUklsczFvajZFT2daeVgyYlNkdXh0cXZiZ2ppR0p0dmRQckdBSEdOQVF5LWRIQ2RpdA?oc=5",
+          "source_date": "2026-12-08"
+        },
+        {
+          "item": "[포토] ‘허블보다 100배 넓게’ 로먼 망원경으로 본 우주",
+          "hook": "허블보다 100배 넓게 로먼 망원경으로 본 우주",
+          "topic": "우주",
+          "why": "그림이 세고 한 번에 이해된다. 다시 보기 좋은 과학.",
+          "source_name": "한국경제",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NS2dNa25PVmVmOUhUWFNZaFhLcE90M1VqWFU2ekpuZEwyOTFmZFh6a21ZMjZKa3YwSEphRFV4eWNPSUFUd1ZvTFhnWGZhNHBXdXU0SlRtZEZmUQ?oc=5",
+          "source_date": "2026-12-08"
+        },
+        {
+          "item": "\"LTE 섞어 쓰던 5G 안녕\"…5G 단독모드, 오해와 진실",
+          "hook": "LTE 섞어 쓰던 5G 안녕…5G 단독모드, 오해와 진실",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "지디넷코리아",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFVTJpOEI1TGRZRFdURG9MWk5wLWV2bDlqVmswT3ctaFBqUHh4UHFYaGpCcjlrWWpYWkt4cXExTUdKdUNFUUFJUG1GUmxyZzR5OThER2xR?oc=5",
+          "source_date": "2026-12-08"
+        },
+        {
+          "item": "\"수학 빼고 모두 1등급\"…경찰이 찾아낸 '내신냥이' 정체",
+          "hook": "수학 빼고 모두 1등급…경찰이 찾아낸 내신냥이 정체",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "한국경제",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yR21RV0lGbFlCQVZmazhWaFZZQU5LZjRzSnlYNklMOHRia002S3VjUllwUFlEREFCZENPZ3RXWnNLb1hIbDRYTHktaWtxQmI3RDhheXNNdDdUdw?oc=5",
+          "source_date": "2026-12-08"
+        },
+        {
+          "item": "음주 운전하다 가드레일 들이받은 현직 경찰관 직위해제",
+          "hook": "음주 운전하다 가드레일 들이받은 현직 경찰관 직위해제",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGOUtuV1lfb2hyLVdkRk9YU0J1X3puNnp6TmtkekhTTFQ5R0RfQkpMWVhNdnBpTWRSUU5xMkYzdnJROERKbkphMEFPTXN0MllQYkRRQXhCM3B2M3pFcC15S1ppSVFENXEtM0k5bUV4OVF2LTVKc2Rr0gF3QVVfeXFMT0xQbzNPYWRPb1RzMmxJUTg2M3lsd1FSWEJqNl93T1d1LW1RYkZtOC1iTVpoNTIwcFJhZzJQZWd6MVBoWm1PX2pFbmQxd2FZQWFQWVBfa2xDeGNIdUlhTGUtZFZ2bVFPWkp0WmJqZm9yZlpOMHpkSG8?oc=5",
+          "source_date": "2026-12-08"
+        },
+        {
+          "item": "애플, 로봇 팔 달린 '홈뷰' 내년 출시…AI 집사 현실로",
+          "hook": "애플, 로봇 팔 달린 홈뷰 내년 출시…AI 집사 현실로",
+          "topic": "AI",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "지디넷코리아",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GXzlwOXVsNTBpRnpaRXBoUkRoQWNEaFpJRjhlSUJqN0lvZ2EyT182N1JReDlQMWptQ0FsU3JYYUMwTDdSa04yRklPQWJEdVRtUjFBX1NB?oc=5",
+          "source_date": "2026-12-08"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "money": [],
+        "tech": [
+          6
+        ],
+        "weird_science": [
+          2
+        ]
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 6
+    },
+    {
+      "categories": [
+        {
+          "id": "incident",
+          "title": "⚠️ 사건·사고",
+          "items": [
+            {
+              "item": "시위대 향해 최루탄 쏘는 레바논 경찰",
+              "hook": "시위대 향해 최루탄 쏘는 레바논 경찰",
+              "topic": "사건",
+              "summary": "시위대 향해 최루탄 쏘는 레바논 경찰 시위대 향해 최루탄 쏘는 레바논 경찰    뉴시스    반정부 시위대에 최루탄 쏘는 레바논 군인    뉴시스    레바논 반정부 시위 격화...베이루트서 군용차량 충돌·군경 부상    메트로신문    레바논 정부·헤즈볼라 갈등 격화...시위에 군경 80여 명 부상    YTN    헤즈볼라, 무장 해제 압박 속 정부 비난…미국·이스라엘 압력에 굴복    국제뉴스",
+              "openings": [
+                "시위대 향해 최루탄 쏘는 레바논 경찰."
+              ],
+              "source_name": "뉴시스",
+              "source_date": "2026-12-08",
+              "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hRGxpZlVJSXVHVGZxRHFtSGk4VEZyQWRMZlZxdDdZb2RwNVk5MFY5WXFrUGtNUW96Mm8xZTBzQmRWRENZWHJCR21UUEMtb1R2MkFIY3k3dHhINTNuZy16WU13RE5zdw?oc=5",
+              "priority": "B"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 6
+    }
+  ]
+}
