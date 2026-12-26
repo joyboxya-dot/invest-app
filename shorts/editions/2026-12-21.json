@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-21",
+  "built_at": "2026-12-21 10:29",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/21 기준, 후보 3건에서 장면·갈등·기괴 과학 축으로 3건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "위헌 논란에 파견 검사 한 명도 못받고… 조작기소 특검 일단 출발",
+          "hook": "위헌 논란에 파견 검사 한 명도 못받고… 조작기소 특검 일단 출발",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "조선일보",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX2FWTEVJNW1rZG1UX3FjU1VJVWF3TGtwWTJCNkdwcU9yS0NtWlh1ejB3LVpMQUtHMV9NV1B0emtCZTNfWHpscTNVUG51TjN6Y0lRWFhGOUdoX3EySS1EWVI0cnBSLUxQRnFhTnRsaTlKQy1fbFVwcmowcDgwVVhXU3R0WTlwc00?oc=5",
+          "source_date": "2026-12-20"
+        },
+        {
+          "item": "65세 미국 시민권자 ‘한국 국적 회복 신청’ 논란 [잇슈#태그]",
+          "hook": "65세 미국 시민권자 한국 국적 회복 신청 논란",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YOWZlTldZVU5oVzd4blRTYjZnaTZteXlOVHAtYnRzekw4aEY2azBXUlp5dERfOWw1eHl6TGs4ZUZnUzB3RGlNSEplanRNS2NoOEw3aGVIb2k3Rnc?oc=5",
+          "source_date": "2026-12-21"
+        },
+        {
+          "item": "약가개편 후폭풍…약 배송 확대 논란…국산 비만약 등장",
+          "hook": "약가개편 후폭풍…약 배송 확대 논란…국산 비만약 등장",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "데일리팜",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MY3NxM1lwUzByYTljZmlsUmxJYmJwWElXVVJvVi1YekV1RjZRbnZveHZjZVBWaFRFbDg5bTVaVllLbmpTSjJIMnFFbmZYak5sa1Q3TnJn?oc=5",
+          "source_date": "2026-12-20"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2,
+          3
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 3
+    },
+    {
+      "categories": [],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 2
+    }
+  ]
+}

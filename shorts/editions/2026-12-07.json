@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-07",
+  "built_at": "2026-12-07 12:44",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/07 기준, 후보 2건에서 장면·갈등·기괴 과학 축으로 2건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "학교에 경찰출동 '비상벨' 설치…스토킹범도 적극 차단",
+          "hook": "학교에 경찰출동 비상벨 설치…스토킹범도 적극 차단",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "연합뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84WUEwblpwR2pjdlA3dlF5OTJCU1pxUnpvOFFZdl9yM3pLRVFteU5XallPZ2FHc1Fxa1VwN2F1c0QzS2s4LTlxNlVlVTE0QW1YTmNCUkRMR21zOFXSAWBBVV95cUxQaHpRYS1LdThVSTFVMkthVDRlVzU3enhYeEcwU1NSTTRRT21lamxkZUc0SURld0dtU2xiSGU2MFkwOHB2V2owVEw3cTRuSVZTVURHX3F3MnBCejVvZG5TZWY?oc=5",
+          "source_date": "2026-12-07"
+        },
+        {
+          "item": "경찰, ‘후원금 전별금 지급’ 강유정 장관후보자 수사 착수",
+          "hook": "경찰, 후원금 전별금 지급 강유정 장관후보자 수사 착수",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40ck0wUWRPdkxoVURkY0lDY19XV2xJOHdfeTNIZkRXS3c0Sml6WU4yQjJRbFRmWkV1MllQVV8xVjl4OS1BUlpEZE0taTJBMk9pLWlyZXJzaml4NG8?oc=5",
+          "source_date": "2026-12-07"
+        }
+      ],
+      "top5": [
+        1,
+        2
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 2
+    },
+    {
+      "categories": [
+        {
+          "id": "celeb",
+          "title": "🔥 유튜버·연예",
+          "items": [
+            {
+              "item": "'AAA 3관왕' 고윤정 \"김선호와 현실서도 해피엔딩\"",
+              "hook": "AAA 3관왕 고윤정 김선호와 현실서도 해피엔딩",
+              "topic": "연예",
+              "summary": "'AAA 3관왕' 고윤정 \"김선호와 현실서도 해피엔딩\" 'AAA 3관왕' 고윤정 \"김선호와 현실서도 해피엔딩\"    머니투데이    '김선호와 열애설 날라'…옆자리 배종옥, 고윤정 단속(?)    머니투데이    고윤정·김선호 '찐' 열애설 날라…배종옥 재빠른 '칼차단'에 팬들 폭소    조선일보    '대상 배우' 고윤정 \"김선호 오빠와 현실서도 해피엔딩..'사극' 재회 바라요\" [AAA 2026 비하인드]    스타뉴스",
+              "openings": [
+                "'AAA 3관왕' 고윤정 \"김선호와 현실서도 해피엔딩\"."
+              ],
+              "source_name": "머니투데이",
+              "source_date": "2026-12-07",
+              "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iZWV1dnExdkZCdmdJM1BoLVNCYkFyX3dMcmxqTUpJaFU0YVpENGxNa0dOT3BjRGlkWm9fRDZTWldvTUhtSXpYZy1HOWhmZ1RueExtQk9YX0tFbmFXVnkxSU5aVHIxVzJvZUxmejJBNGw4OE3SAXhBVV95cUxONVc2ZFNiUDlIS1dfZFpHaWVLcVF0c3drVmt5NWYwM1g2b0ItR2YzbE1jVzVlNm5mV2t0V1dRLTlRVU9SM25kZkRzc0VKbGpESEJTMTlBSlJ4WFBoYjJFMVp0bEswbDhidjQ5cGpKNFJEY1ctTjNWamM?oc=5",
+              "priority": "B"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 3
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-16",
+  "asof": "2026-12-16",
+  "built_at": "2026-12-18 01:43",
+  "pinned_id": "mom_only_flat20_buynew_sr_t10_lb15_vix25nb_ss20_stoptopup25_rate_pause_b_sd7_h1neg3_secqqq5_lagm1n42p20_div60p3b40_top5_penult_sp500",
+  "universe_n": 500,
+  "pool_n": 500,
+  "lookback_months": 3,
+  "min_lookback_ret": 0.15,
+  "top_n": 10,
+  "rows": [
+    {
+      "rank": 1,
+      "symbol": "PTC",
+      "name": "PTC Inc.",
+      "mom_ret": 0.4615441975970018,
+      "day_ret": 0.0009679186879898438,
+      "in_holdings": false,
+      "live_slot": true
+    },
+    {
+      "rank": 2,
+      "symbol": "MRNA",
+      "name": "Moderna",
+      "mom_ret": 0.39703923324371315,
+      "day_ret": 0.010062648763244475,
+      "in_holdings": true,
+      "live_slot": true
+    },
+    {
+      "rank": 3,
+      "symbol": "APP",
+      "name": "AppLovin",
+      "mom_ret": 0.39368775792500976,
+      "day_ret": 0.03622782309287542,
+      "in_holdings": false,
+      "live_slot": true
+    },
+    {
+      "rank": 4,
+      "symbol": "IDXX",
+      "name": "Idexx Laboratories",
+      "mom_ret": 0.3802519194446341,
+      "day_ret": 0.012338019957802704,
+      "in_holdings": true,
+      "live_slot": true
+    },
+    {
+      "rank": 5,
+      "symbol": "CBOE",
+      "name": "Cboe Global Markets",
+      "mom_ret": 0.3666427283281557,
+      "day_ret": -0.027264950788423836,
+      "in_holdings": false,
+      "live_slot": true
+    },
+    {
+      "rank": 6,
+      "symbol": "BIIB",
+      "name": "Biogen",
+      "mom_ret": 0.3643459538366085,
+      "day_ret": 0.015149427810947413,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 7,
+      "symbol": "HAS",
+      "name": "Hasbro",
+      "mom_ret": 0.3362042309907187,
+      "day_ret": 0.0153289591559993,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 8,
+      "symbol": "CLX",
+      "name": "Clorox",
+      "mom_ret": 0.30419053287348974,
+      "day_ret": -0.008349267428585994,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 9,
+      "symbol": "CCL",
+      "name": "Carnival Corporation",
+      "mom_ret": 0.3002312326565779,
+      "day_ret": 0.013069616609442836,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 10,
+      "symbol": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "mom_ret": 0.2965508338595366,
+      "day_ret": 0.011935155569093858,
+      "in_holdings": false,
+      "live_slot": false
+    }
+  ],
+  "note": "핀 규칙 동일: 매매시점 시총500 · 3M 모멘텀 · 룩백≥15% · Top10 (실매매는 Top5)"
+}

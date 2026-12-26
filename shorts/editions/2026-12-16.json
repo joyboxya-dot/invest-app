@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-16",
+  "built_at": "2026-12-16 18:56",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/16 기준, 후보 3건에서 장면·갈등·기괴 과학 축으로 3건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "“꼭 안아줄게“…아기원숭이 ’펀치’ 추모 발길, 동물원 방문객 2배",
+          "hook": "꼭 안아줄게…아기원숭이 펀치 추모 발길, 동물원 방문객 2배",
+          "topic": "과학",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "연합뉴스TV",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSTmJZbXpCcWh2eUVyclFCUVhPaXFCQkg2WURUVFhrUFNhTGdhb0dhLWpBRGZFUjk4ZXhvamFudGFWaFQ4dU5ZLUptS09wVFdyOWw0WENuc01CX3ZNZHkzV3VacUxHU1E?oc=5",
+          "source_date": "2026-12-15"
+        },
+        {
+          "item": "이 대통령, ‘모두의 AI’ 성능 논란에 “우리 아이 바보라 흉보면 진짜 바보 돼”",
+          "hook": "이 대통령, 모두의 AI 성능 논란에 우리 아이 바보라 흉보면 진짜 바보 돼",
+          "topic": "AI",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "경향신문",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VNTZZb0UxaGFKNVFMUHRIZjdKb214SkZmcGlvaFI5d1E5X0JhLUYzSndnanJPeUE5LWZzVXFVYzRXZTJidEFOU1hETERSR1NCYzFWNXBkMmlaUdIBX0FVX3lxTE1ORHd6cG93NjdwUEJFdVR3VURGSnFpU2dpaFlWZkJob3dWWDFKWW1UU1Q1VTdNNkp2QklGaFpyWkdiMFRCWi1tRmxKeWZEZ0psaGYwZl9ZbUsxRHFPWjRB?oc=5",
+          "source_date": "2026-12-15"
+        },
+        {
+          "item": "교통단속 중 70대 여성에 테이저건 3차례…경찰서 전원 사직",
+          "hook": "교통단속 중 70대 여성에 테이저건 3차례…경찰서 전원 사직",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "미주중앙일보",
+          "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zZU51Nm11OTNBSFlRdW1CVnktOS1YeWxKQW44dTdvdUlRYTRuMzV4ZjBlNnFWSWVuT3BhRU83dHBFNVpxU2hMd1BkTl8xbUpIbnhiYlRoVVN5a1NwUFp3VjZR?oc=5",
+          "source_date": "2026-12-15"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          3
+        ],
+        "money": [],
+        "tech": [
+          2
+        ],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 3
+    },
+    {
+      "categories": [
+        {
+          "id": "incident",
+          "title": "⚠️ 사건·사고",
+          "items": [
+            {
+              "item": "58세 김건모, 논란 6년 만의 복귀 후 근황…\"변함없는 목소리\"",
+              "hook": "58세 김건모, 논란 6년 만의 복귀 후 근황…변함없는 목소리",
+              "topic": "연예",
+              "summary": "58세 김건모, 논란 6년 만의 복귀 후 근황…\"변함없는 목소리\" 58세 김건모, 논란 6년 만의 복귀 후 근황…\"변함없는 목소리\"    머니투데이    6년 공백 김건모, 선글라스 쓰고 두 손 모아 \"반갑습니다\"    뉴시스    “국민가수가 돌아왔다” 김건모, 오늘 자작곡 발매…10년 만    매일경제    ‘성폭행 무혐의’ 김건모, 6년간 폭싹 늙어버린 얼굴... 수척해진 몸에 ‘건강 걱정’    조선일보    “제 이야기 담았다” ‘컴백’ 김건모, 핼쑥한 얼굴 인터뷰 공개    스포츠경향",
+              "openings": [
+                "58세 김건모, 논란 6년 만의 복귀 후 근황…\"변함없는 목소리\"."
+              ],
+              "source_name": "머니투데이",
+              "source_date": "2026-12-16",
+              "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZTlpHbjZsR1l3S0Y0MWQwVFBETjdQdWY1MlZPSlFZOGp2QWdWNXhXMEdLdnVNTkF5dkZBbENWeE5oeG14VG9aWFlXWkhNUkM1OS1rREt1Y1A4RWs0LTFTNGtRdDNHWmZqdTI5aGFhZm5IcTTSAXhBVV95cUxNbU5FWWRWbUY4b09mRlNGcE5OSDdTazFTRXJfcXpJS25LbHJWdm00Nm1xS2hJT1dSVkl5c1Q0Y1JKRmZWS25NVFBMUy1NazdRbmdsM2FlTllHMTNOREFMMW5Jc2JTQUFrZmVNMW9Vd0xvdFRiUGd3NWc?oc=5",
+              "priority": "A"
+            },
+            {
+              "item": "경찰에 공문보낸 청담르엘, 인권위 진정한 배달노조…‘라이더 출입 제한’ 갈등 심화",
+              "hook": "경찰에 공문보낸 청담르엘, 인권위 진정한 배달노조…라이더 출입 제한 갈등 심화",
+              "topic": "사건",
+              "summary": "경찰에 공문보낸 청담르엘, 인권위 진정한 배달노조…‘라이더 출입 제한’ 갈등 심화 경찰에 공문보낸 청담르엘, 인권위 진정한 배달노조…‘라이더 출입 제한’ 갈등 심화    경향신문    '배달 오토바이 출입 거부' 청담동 아파트, 경찰에 '집회 제한' 민원 제기    MBC 뉴스    배달노조는 인권위·아파트는 경찰에…'통행 갈등' 연일 격화(종합2보)    연합뉴스    ‘배달 오토바이 출입 갈등에’…배달노조는 인권위 진정·아파트는 집회 제한 요청    KBS 뉴스    ‘배달 갑질’ 논란 청담르엘 입주민들, 이번엔 “집회·시위 막아달라” 경찰에 공문    경기일보",
+              "openings": [
+                "경찰에 공문보낸 청담르엘, 인권위 진정한 배달노조…‘라이더 출입 제한’ 갈등 심화."
+              ],
+              "source_name": "경향신문",
+              "source_date": "2026-12-16",
+              "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VjE1cG1tbDRQNXVLN0NJRGV6TDJSdExqQU5rNWN0OC1fYy1wcUFjVkFFdjk3eDhQWTdsX29sUmdQSkwtRWt1U0FPamZYeU9IXzIydE5BblBHd9IBX0FVX3lxTFAxZ1U2UDBuQmNWT1lVLU12TERYbjdVY2EyY29BcURud1l4WkNSVWxjTnF4dGVLWUloaHBqallBR25GZkNwb091OGxPajkyN003MHJQak9ZbFAtcW0wOUFB?oc=5",
+              "priority": "B"
+            },
+            {
+              "item": "경북경찰, 한국시리즈 입장권‧유명가수 콘서트 등 암표 2,738매(4억 3천만 원 상당) 부정 판매한 일당 5명 검거",
+              "hook": "경북경찰, 한국시리즈 입장권‧유명가수 콘서트 등 암표 2,738매(4억 3천만 원 상당) 부정 판매한 일당 5명 검거",
+              "topic": "사건",
+              "summary": "경북경찰, 한국시리즈 입장권‧유명가수 콘서트 등 암표 2,738매(4억 3천만 원 상당) 부정 판매한 일당 5명 검거 경북경찰, 한국시리즈 입장권‧유명가수 콘서트 등 암표 2,738매(4억 3천만 원 상당) 부정 판매한 일당 5명 검거    데일리대구경북뉴스    야구 팬들 ‘피켓팅’할 때 매크로로 싹쓸이···KS입장권 등 암표 2700여장 부정 판매 일당 검거    경향신문    야구팬들 피 터지는 예매 전쟁 벌일 때…입장권 1만 1200장 확보한 암표상 일당의 최후    조선일보    연말연시 공연 암표 집중 대응! - 전체 | 카드/한컷 | 멀티미디어    정책브리핑    경북경찰, 암표 팔아 수억 챙긴 일",
+              "openings": [
+                "경북경찰, 한국시리즈 입장권‧유명가수 콘서트 등 암표 2,738매(4억 3천만 원 상당) 부정 판매한 일당 5명 검거."
+              ],
+              "source_name": "데일리대구경북뉴스",
+              "source_date": "2026-12-16",
+              "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkSzVpM1RlbUZJbExXZkowTjREQk9PNFpvVXB3UXM4ZG9Pa1pQaUFoZEVfb1ZKRTZmb3NhQ1pYWlFEeTFOMFFpUFc0dmk5Nnd0am9nQ1BGOWpIRWdnSlExZ3ZiYUxIQQ?oc=5",
+              "priority": "B"
+            }
+          ]
+        },
+        {
+          "id": "celeb",
+          "title": "🔥 유튜버·연예",
+          "items": [
+            {
+              "item": "\"전현무 꿈꿨는데\"...김선근 아나, 배달·세탁물 수거까지 '냉혹한 현실'",
+              "hook": "전현무 꿈꿨는데...김선근 아나, 배달·세탁물 수거까지 냉혹한 현실",
+              "topic": "연예",
+              "summary": "\"전현무 꿈꿨는데\"...김선근 아나, 배달·세탁물 수거까지 '냉혹한 현실' \"전현무 꿈꿨는데\"...김선근 아나, 배달·세탁물 수거까지 '냉혹한 현실'    스포츠조선    ‘7억 빚’에 KBS 떠난 김선근 아나운서…무슨일    문화일보    KBS 퇴사→7억 빚더미…김선근, 야간 음식 배달 근황    스포츠동아    ‘인간극장’ 김선근, 아나운서 활동에 밤 배달 병행    제주교통복지신문    '인간극장' 김선근, 빚 갚으려 밤낮 배달·강의 투혼    국제뉴스",
+              "openings": [
+                "\"전현무 꿈꿨는데\"...김선근 아나, 배달·세탁물 수거까지 '냉혹한 현실'."
+              ],
+              "source_name": "스포츠조선",
+              "source_date": "2026-12-16",
+              "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTFzN21uUHR0MkxnZkJfM2QwTnNoOW51cEgxaURTSTh5TDdJUHR5Vl91dF93aDJJdGRHcGdzUEJYUVplcDNyYXBKYmdJSmlGeFVUTWl1NWtDWlFxUlpGV0hUZDRzX2VwWmswWU5nb3huazNhOXAtcHZJV2NOVzItLWRkRS0?oc=5",
+              "priority": "B"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 6
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-13",
+  "built_at": "2026-12-13 18:45",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/13 기준, 후보 4건에서 장면·갈등·기괴 과학 축으로 4건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "‘80대 어머니 숨지게 한 혐의’ 50대 남성 구속 영장",
+          "hook": "80대 어머니 숨지게 한 혐의 50대 남성 구속 영장",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4THBKdVgtLW1NbGhaTzJpaDE5YmNEN1pLQXAtei1DbU1DWHVFbTM1QUx2QXd4TGdHNnMwa1k1Zm54SWQzUlplNHp2R2h4WFlSdnI1VG1KN1pGNFE?oc=5",
+          "source_date": "2026-12-13"
+        },
+        {
+          "item": "AI 수익성 논란에 삼성전자·SK하이닉스 시가총액 비중 7개월 만에 최저",
+          "hook": "AI 수익성 논란에 삼성전자·SK하이닉스 시가총액 비중 7개월 만에 최저",
+          "topic": "반도체",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "조선일보",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdzRJcXVRc2kwcHJ0elEzaTRvcmt0ZDkxbHdtSHg4U2tUeXBMQy1yNllLTTBjM29iMFVUQTZxRHRIcDJuRVNGM0lpTDBtNlBPX0lNM3VocHY5UGRLZkg3RVZiT0lTU1Zabk5ROVhpQTRFczBOQkdOcktwelJaZ3RRbw?oc=5",
+          "source_date": "2026-12-13"
+        },
+        {
+          "item": "경찰, 108일간 마약 특별단속‥유흥가·온라인·의료용 집중수사",
+          "hook": "경찰, 108일간 마약 특별단속‥유흥가·온라인·의료용 집중수사",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5QkJKekd3anJOUjhXNWhMWEd3TzMwdGRaSUxudExWM0J2bExaVGtsbDQza0IydnNXdUhEMnZXQWJSV3ZWWWNkTjBBYVg0NDdxY0QwaUx5TE43RFIzOFE4d2lVMWlFTGFWZ29BZ214MmtzQ0FwY2lhdtIBeEFVX3lxTFBHQnBwT3BEeDVsZjJ0bGhRQTNMNDJiQVNNRDYxdWx0NmtrZW54UE5iRFpMWWJENW5XUEJGNGVJenlFQkpmZC1RRWs5QW9hSUlTMjk0aU9IUmcyREs3ZFV1bjBhZ2F0b08wcjdLbktiT0pINklzYU9LRA?oc=5",
+          "source_date": "2026-12-13"
+        },
+        {
+          "item": "아파트 술자리서 여성 3명에게 흉기 휘둘러 2명 살해···경찰 50대 남성 검거",
+          "hook": "아파트 술자리서 여성 3명에게 흉기 휘둘러 2명 살해···경찰 50대 남성 검거",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "경향신문",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ILThseXFKMjFaUzNXMjhURHk0WDFFekRPbFQ0OTJsNkJWTTl0UEpIbkFqZkJCM3RtNHFvcEhmUkNvYXlqLXdYX3N5RDJRZVdNSVZCQXRNX0hTUQ?oc=5",
+          "source_date": "2026-12-12"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          3,
+          4
+        ],
+        "money": [],
+        "tech": [
+          2
+        ],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 4
+    },
+    {
+      "categories": [
+        {
+          "id": "incident",
+          "title": "⚠️ 사건·사고",
+          "items": [
+            {
+              "item": "강원 춘천서 '만취 운전'하다 역주행 사고‥20대 여성 경찰 붙잡혀",
+              "hook": "강원 춘천서 만취 운전하다 역주행 사고‥20대 여성 경찰 붙잡혀",
+              "topic": "사건",
+              "summary": "강원 춘천서 '만취 운전'하다 역주행 사고‥20대 여성 경찰 붙잡혀 강원 춘천서 '만취 운전'하다 역주행 사고‥20대 여성 경찰 붙잡혀    MBC 뉴스    춘천서 만취 역주행하다 오토바이·승용차 3대 충돌…20대 입건    연합뉴스    만취 상태로 역주행한 20대 경찰 입건…차량 2대 충돌    KBS 뉴스    만취 상태로 역주행하다 연쇄 충돌…20대 여성 운전자 입건    뉴스1    춘천 석사사거리 인근서 3중 충돌…역주행 모닝 운전자 치료    국제뉴스",
+              "openings": [
+                "강원 춘천서 '만취 운전'하다 역주행 사고‥20대 여성 경찰 붙잡혀."
+              ],
+              "source_name": "MBC 뉴스",
+              "source_date": "2026-12-13",
+              "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLaWNyOG9uckpCT1FkSlVGazZBaFJLVm4ydFREOEQ4WmNpMW01anMwc2U3MW1PWFdYNS1oU25BYWpfaDk1U0RRMWpqdjM3dHdwU3oteGFHU1pVSTZOdXN0UmNUM0JiR0dPSGhRZjJ2STFzM19fV3VxQ9IBeEFVX3lxTE5ocjh0bjFmdUR5al9ZU1Y0RnJ4bjY2eW0xanhaRy0xTkVEbl9kQlpqYTlCMHptUWJuNWVjRnZoZk9CMi1LSnR6SDMtQ19HYTRBWWU5Uy01bUdiSlBNdnliWlBvZGFDT19JR2FJTGR6cDhFa1Jsd1JxUQ?oc=5",
+              "priority": "B"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 5
+    }
+  ]
+}

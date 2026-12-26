@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-22",
+  "built_at": "2026-12-22 12:27",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/22 기준, 후보 1건에서 장면·갈등·기괴 과학 축으로 1건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "\"바지·속옷 벗기고 추행도\"...가해 병사들 경찰 수사",
+          "hook": "바지·속옷 벗기고 추행도...가해 병사들 경찰 수사",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "YTN",
+          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UQTVPTEpTNWhjQjI2ai11QWI0VkVVTmhNaWJ4ZXV0dkxaSVZxTkFVR1d6ZlVIajBGZDIwZUJnT2pBVU0zek5lR2JSUWJuSkdMei1fRTg2OGRnTEs3cVE?oc=5",
+          "source_date": "2026-12-21"
+        }
+      ],
+      "top5": [
+        1
+      ],
+      "buckets": {
+        "domestic": [
+          1
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 1
+    },
+    {
+      "categories": [
+        {
+          "id": "celeb",
+          "title": "🔥 유튜버·연예",
+          "items": [
+            {
+              "item": "‘리센느와 합동 무대는 연예인 세습 특혜’ 논란에 가수 이지혜 “엄마로서 마음 너무 무거워⋯무대 서지 않기로 결정”",
+              "hook": "리센느와 합동 무대는 연예인 세습 특혜 논란에 가수 이지혜 엄마로서 마음 너무 무거워⋯무대 서지 않기로 결정",
+              "topic": "연예",
+              "summary": "‘리센느와 합동 무대는 연예인 세습 특혜’ 논란에 가수 이지혜 “엄마로서 마음 너무 무거워⋯무대 서지 않기로 결정” ‘리센느와 합동 무대는 연예인 세습 특혜’ 논란에 가수 이지혜 “엄마로서 마음 너무 무거워⋯무대 서지 않기로 결정”    강원일보    이지혜, 자녀 특혜 논란에 딸 연예대상 무대 취소…“마음 무거워”    매일경제    \"이지혜 딸이 왜 나와\"...리센느 합동무대 특혜 논란에 결국 취소    머니투데이    ’연예인 특혜 의혹’ 이지혜, 딸·리센느 합동 무대 취소…“악플 우려“    연합뉴스TV    ‘특혜 논란’ 이지혜, 결국 백기 들었다…“딸X리센느 합동무대 취소”    스포츠경향",
+              "openings": [
+                "‘리센느와 합동 무대는 연예인 세습 특혜’ 논란에 가수 이지혜 “엄마로서 마음 너무 무거워⋯무대 서지 않기로 결정”."
+              ],
+              "source_name": "강원일보",
+              "source_date": "2026-12-22",
+              "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FcldXZlo1V1VqdHNPeHc1RXI3U2RPcmZMbWdSX0Iwa3V6aXZJRE1IcG1iUmptVjczTjZ2U3hNN3FnR25PRHYwYUNkSi00SFFVY0lVV21OZ1lKU0E?oc=5",
+              "priority": "B"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 2
+    }
+  ]
+}

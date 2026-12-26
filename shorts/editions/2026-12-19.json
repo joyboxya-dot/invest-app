@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-19",
+  "built_at": "2026-12-19 10:32",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/19 기준, 후보 4건에서 장면·갈등·기괴 과학 축으로 4건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "트럼프 \"내년 김정은과 회동 잡힐듯…남북정상 대화하면 좋아\"(종합)",
+          "hook": "트럼프 내년 김정은과 회동 잡힐듯…남북정상 대화하면 좋아()",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "연합뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1U3hBN3hZbVAzcFFWRUxmcXVzSWszWk9XM25zY3hvdEVzVTFpV0RLc2RFNVFCNEhBU1Z1VlI0TlJ0OC1NaDhRY09BQlpOU09oMHJkeTNielNDcmvSAWBBVV95cUxQbktjYmdNejFUY1NWVFYwLUN2S3Ezb0tIVEt1eVBKMjRkOUFsNjNPR1FYd3FuVzRvUERMLWRPeUEzRHhQeENyY3lRVFdIUEVDR0M3Y3BXUktNZ2xGcnY4c3g?oc=5",
+          "source_date": "2026-12-18"
+        },
+        {
+          "item": "EU, 폭발 참사 세르비아 피해 복구에 870억원 지원키로",
+          "hook": "EU, 폭발 참사 세르비아 피해 복구에 870억원 지원키로",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "연합뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aZ1QyQTJlTUZHU0NSLWQxLTAtSGZLdFhrYmtNMWpOQm5VYWJBdHF1bDJKdkY1SnFoZUh5c0dNTjZMYWg0X3hNaXdIUlFDSmRld3ZVdFJZYVpucjDSAWBBVV95cUxOVzlFUUQzZHJ5eWI5OXBnUGJLNFJuTHRDZko3NzN5dW5GT2JZOW9zLS1kcUFMUjZ1WXprcW5jeEdadnNfQWtaZ19OWHNCbUZnWkluMXZJZjhWYllMQVRxcnM?oc=5",
+          "source_date": "2026-12-18"
+        },
+        {
+          "item": "대구 지하철 참사 23년 만 ’2·18기념공원’ 이름 찾았다",
+          "hook": "대구 지하철 참사 23년 만 2·18기념공원 이름 찾았다",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "연합뉴스TV",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XcENfMlAzdzZFOXl5X1M3aUJzeUk4TFJRdHBTSTNfSHRON1VDZ3I4TWpOUXpxRjhXLVJVaVR4amtkQ3FGVzRUV1l2ZlNVcDNOS29kX2x2dENDMVAwSXRKRUVkMndQTWs?oc=5",
+          "source_date": "2026-12-18"
+        },
+        {
+          "item": "“우리가 찐댄” 아시아나 비하 논란…대한항공 땅콩회항 소환한 박창진",
+          "hook": "우리가 찐댄 아시아나 비하 논란…대한항공 땅콩회항 소환한 박창진",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pOFpyRkRBVjJQZ19WSnZQTEJ0Q0VsRi1OV29jSDhKUmdXaWw1Uk5ZS0hJVi1lVjl4RFJFZms4ajUzeDkzcldMYnR3QW4wQTNYZmw0bTNac2ItQ3BsdjFaMldkS2FCSGQ4NkFPeDZrUVFFUQ?oc=5",
+          "source_date": "2026-12-18"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 4
+    },
+    {
+      "categories": [
+        {
+          "id": "incident",
+          "title": "⚠️ 사건·사고",
+          "items": [
+            {
+              "item": "교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황",
+              "hook": "교통사고 두 번에 드라마 하차…이청아, 10개월 만에 벌크업 인간 근황",
+              "topic": "사건",
+              "summary": "교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황 교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황    머니투데이    교통사고 이청아 “이제 걸을 수 있어” 10개월 만에 복귀    동아일보    이청아, 허리부상 후 근황… \"좌절과 슬픔 많았던 한 해\"    한국일보    ‘교통사고 하차’ 이청아 “근육 6kg 복구, 튼튼해졌다”…10개월 만에 근황    헤럴드경제    “이청아 돌아왔습니다” 두 차례 교통사고·작품 하차…“하루에 한 걸음씩”    스포츠서울",
+              "openings": [
+                "교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황."
+              ],
+              "source_name": "머니투데이",
+              "source_date": "2026-12-18",
+              "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ta3FobzVxdEY3cFpQS2pqVGlKTDRieUxMc1RZeXN0OVNieW1QRXdySGo3eDFkeDdiNHlCQ3BSVXNIVHNzWFB5Szg3TmdhQVNtWHpwYk9UVFltNWNqTUJaS2gtWUNGNEhFbkhZRHRqU1BYVFnSAXhBVV95cUxNb1RvaHk0ZDl1WnU2ZHZXcHRHanJiQmM2Y2NuakNVX0xleW8tcGVVNUpZb3lVVTk4V1NveElUWlp0MEYwbHRTRGhyN2Zyd3N4ZFVPdFZ2bTlHSEtHZU4xOWYwNk5LSzE1Q0hYWHU2YW9Kc1JpdVAtSmY?oc=5",
+              "priority": "A"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 4
+    }
+  ]
+}

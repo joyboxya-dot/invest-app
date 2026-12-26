@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-18",
+  "asof": "2026-12-18",
+  "built_at": "2026-12-19 00:16",
+  "pinned_id": "mom_only_flat20_buynew_sr_t10_lb15_vix25nb_ss20_stoptopup25_rate_pause_b_sd7_h1neg3_secqqq5_lagm1n42p20_div60p3b40_top5_penult_sp500",
+  "universe_n": 500,
+  "pool_n": 500,
+  "lookback_months": 3,
+  "min_lookback_ret": 0.15,
+  "top_n": 10,
+  "rows": [
+    {
+      "rank": 1,
+      "symbol": "CHTR",
+      "name": "Charter Communications",
+      "mom_ret": 0.4909607291214828,
+      "day_ret": 0.06220402166124095,
+      "in_holdings": false,
+      "live_slot": true
+    },
+    {
+      "rank": 2,
+      "symbol": "APP",
+      "name": "AppLovin",
+      "mom_ret": 0.48926302043689573,
+      "day_ret": 0.09249468122290816,
+      "in_holdings": false,
+      "live_slot": true
+    },
+    {
+      "rank": 3,
+      "symbol": "PTC",
+      "name": "PTC Inc.",
+      "mom_ret": 0.4481075965715098,
+      "day_ret": -0.0040165160156384605,
+      "in_holdings": false,
+      "live_slot": true
+    },
+    {
+      "rank": 4,
+      "symbol": "CCL",
+      "name": "Carnival Corporation",
+      "mom_ret": 0.40785392415651,
+      "day_ret": 0.06509883563322472,
+      "in_holdings": false,
+      "live_slot": true
+    },
+    {
+      "rank": 5,
+      "symbol": "MRNA",
+      "name": "Moderna",
+      "mom_ret": 0.39215907891760193,
+      "day_ret": -0.005329512615812826,
+      "in_holdings": true,
+      "live_slot": true
+    },
+    {
+      "rank": 6,
+      "symbol": "IDXX",
+      "name": "Idexx Laboratories",
+      "mom_ret": 0.37925479779809135,
+      "day_ret": 0.005417959997755073,
+      "in_holdings": true,
+      "live_slot": false
+    },
+    {
+      "rank": 7,
+      "symbol": "CBOE",
+      "name": "Cboe Global Markets",
+      "mom_ret": 0.369046122974386,
+      "day_ret": 0.017763992089996572,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 8,
+      "symbol": "BIIB",
+      "name": "Biogen",
+      "mom_ret": 0.36367362142936543,
+      "day_ret": 0.007486851824349605,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 9,
+      "symbol": "DLTR",
+      "name": "Dollar Tree",
+      "mom_ret": 0.34549983909876847,
+      "day_ret": 0.024677961963718298,
+      "in_holdings": false,
+      "live_slot": false
+    },
+    {
+      "rank": 10,
+      "symbol": "CASY",
+      "name": "Casey's",
+      "mom_ret": 0.3264848925682493,
+      "day_ret": 0.030187181943897246,
+      "in_holdings": false,
+      "live_slot": false
+    }
+  ],
+  "note": "핀 규칙 동일: 매매시점 시총500 · 3M 모멘텀 · 룩백≥15% · Top10 (실매매는 Top5)"
+}

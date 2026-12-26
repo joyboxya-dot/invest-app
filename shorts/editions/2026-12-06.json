@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "built_at": "2026-12-06 12:24",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/06 기준, 후보 3건에서 장면·갈등·기괴 과학 축으로 3건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "北노동신문 \"김정은 방중으로 북중관계 새로운 전략적 단계로\"",
+          "hook": "北노동신문 김정은 방중으로 북중관계 새로운 전략적 단계로",
+          "topic": "북한",
+          "why": "장면과 갈등이 분명하다. 후속 쇼츠로 이어진다.",
+          "source_name": "연합뉴스TV",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUZ2tEYk1XMUJUX1YwQUtPZUtoMV9hdm1yUlZ6NmxsWnpwTi1jUTFzRlMwTUJRall5WkFNN1hyU05IUkhvd0xabk5ZRG9vcDdXZ3pPUGhiejgxTTFWbE41ZjdEaHpzTVE?oc=5",
+          "source_date": "2026-12-05"
+        },
+        {
+          "item": "현직 변호사, 남경주 재판서 탄원서 낭독에 “매우 기괴…이기적”",
+          "hook": "현직 변호사, 남경주 재판서 탄원서 낭독에 매우 기괴…이기적",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "문화일보",
+          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dlNOSE9JY2RhMDdJdDd0SW85UHBNdVM0UzZiTXJYRVpSbUp5X1NnMk9ZZVdOX3d3MXU2THR4SzhMSnNnTktBMDV1UjEzYmdQ?oc=5",
+          "source_date": "2026-12-05"
+        },
+        {
+          "item": "‘공격적 구조조정 전문가’ 김용범 메리츠 부회장, 특정 인맥으로 자본시장 개혁 추진 논란",
+          "hook": "공격적 구조조정 전문가 김용범 메리츠 부회장, 특정 인맥으로 자본시장 개혁 추진 논란",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "조선일보",
+          "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlpxZUQtR3huQlVzT0xnb2U1T1c1NWtEcEpfQ1BDaTlYbGF2d1NIeFE0STJLelcxUVAzRlpaRW1sbmp5NExVbzRnaUpTeDNKTGVyNFlPdjYxN0E2X084TWx5d1V2TXlVQkNxNXVCTmVSQWU5dzM1eU5VVzMyTUIxSm5rSms3bjlKcnFR?oc=5",
+          "source_date": "2026-12-06"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2,
+          3
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 3
+    },
+    {
+      "categories": [
+        {
+          "id": "incident",
+          "title": "⚠️ 사건·사고",
+          "items": [
+            {
+              "item": "“머리카락은 안 들켜, 카메라 고정”…이번엔 내신 시험 ‘AI 커닝’ 글 논란",
+              "hook": "머리카락은 안 들켜, 카메라 고정…이번엔 내신 시험 AI 커닝 글 논란",
+              "topic": "AI",
+              "summary": "“머리카락은 안 들켜, 카메라 고정”…이번엔 내신 시험 ‘AI 커닝’ 글 논란 “머리카락은 안 들켜, 카메라 고정”…이번엔 내신 시험 ‘AI 커닝’ 글 논란    한겨레    “머리카락에 카메라, 수학 빼고 다 1등급”…고교내신 커닝 자랑글 발칵    중앙일보    ‘내신냥이’ 부정행위 인증글 논란···경찰 수사 착수    경향신문    \"수학 빼고 1등급…머리카락에 카메라 숨겨\" 경찰 조사    JTBC    전교조 강원 “교사 부정행위 감독 분쟁 부담 우려”    KBS 뉴스",
+              "openings": [
+                "“머리카락은 안 들켜, 카메라 고정”…이번엔 내신 시험 ‘AI 커닝’ 글 논란."
+              ],
+              "source_name": "한겨레",
+              "source_date": "2026-12-05",
+              "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yNHBCdWxVaEppSjUxYXRtRFF5c2NGTWhTV3Y5RGR5N2JacnE3eFhfNHhvYTRhV2E4RkRlTU5sTEV6RmhIc09FOWY2cHZiMUM2U3h6Vkp6V3Z5Vi1pcmhiQU5MaU80cnU5LUVwMFRlaVNTdw?oc=5",
+              "priority": "B"
+            }
+          ]
+        },
+        {
+          "id": "celeb",
+          "title": "🔥 유튜버·연예",
+          "items": [
+            {
+              "item": "‘라이어’ 유연석 사망 진실 밝혀진다 \"서현진과 마지막 충돌\"",
+              "hook": "라이어 유연석 사망 진실 밝혀진다 서현진과 마지막 충돌",
+              "topic": "연예",
+              "summary": "‘라이어’ 유연석 사망 진실 밝혀진다 \"서현진과 마지막 충돌\" ‘라이어’ 유연석 사망 진실 밝혀진다 \"서현진과 마지막 충돌\"    JTBC    '라이어' 대본X연출X배우 완벽 시너지, 자체 최고 시청률 경신하며 종영    MBC    '성폭행 생존자' 열연한 서현진 \"母, 광고 나와야 '숨 좀 돌리겠다'라고\" ('라이어')    조선일보    가해자 유연석 벗어나 살아남은 서현진…'라이어' 5.2% 종영    연합뉴스    '라이어' 김지현 \"이야기 한 부분 행복\"…종영 소감    전자신문",
+              "openings": [
+                "‘라이어’ 유연석 사망 진실 밝혀진다 \"서현진과 마지막 충돌\"."
+              ],
+              "source_name": "JTBC",
+              "source_date": "2026-12-05",
+              "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CRUVpT1QtRVJEUUs0czU4ci1CZGtieW1oeEI0R1dsOWV4dEh0cEg2eWd0QnJsbUtBT1lEblVmdVRUVVVNQlFFVTZ3cVpJMnJpYzI0cw?oc=5",
+              "priority": "B"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 4
+    }
+  ]
+}

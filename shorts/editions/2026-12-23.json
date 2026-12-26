@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-23",
+  "built_at": "2026-12-23 11:48",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/23 기준, 후보 5건에서 장면·갈등·기괴 과학 축으로 5건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "1억달러 건물 4분의1 값에 꿀꺽…트럼프, 이해충돌 논란",
+          "hook": "1억달러 건물 4분의1 값에 꿀꺽…트럼프, 이해충돌 논란",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "한국경제",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6bU8wanFIM2NBaERZSGxzZWYzVF9qd01mQWFvay1MYklCT09GYlNhQ1FGQnZwR2s2bEI4cnRpVDB0TU83Mk9DejJMRDl3aHgza0wxQ3ZPUTY5dw?oc=5",
+          "source_date": "2026-12-23"
+        },
+        {
+          "item": "여객기 참사 2주기…“2년 새 세 번째 장례 참담”",
+          "hook": "여객기 참사 2주기…2년 새 세 번째 장례 참담",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "KBS 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53eFh1QlBXR2hhRUNVd1B4RlZFT190YjhNN3g0anZHbTh3TzFzZUN5VVMwc1kzbEhkTjZVanF3R3FYNTQyRjF4X2h6bC1FcnZHVFY5dU9aN3VNSVVuVkJLbF9oUk5Gdw?oc=5",
+          "source_date": "2026-12-22"
+        },
+        {
+          "item": "’둠스데이’ 쿠키 차별 논란 일단락…일반관서도 영상 공개",
+          "hook": "둠스데이 쿠키 차별 논란 일단락…일반관서도 영상 공개",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "연합뉴스TV",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13cnJEYjdUWXRkY2hCeWx6RUtQSGpZLW8yQnpQampZTlFEUG1HcmNnN1V5UFZUZU9WQW5uaDdiSFdXRUdoZ0FIM2FpZXN2WjZCNGRnOUVWbGg5TUw2ajIzYlpiVklBZUU?oc=5",
+          "source_date": "2026-12-23"
+        },
+        {
+          "item": "네타냐후 “美 없이 이란 공습 준비, 아이젠코트가 취소” 진실 공방",
+          "hook": "네타냐후 美 없이 이란 공습 준비, 아이젠코트가 취소 진실 공방",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "동아일보",
+          "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wanFfVS1hTzdRcDFNNWY4bk5OSUpXOURBTEVacktVdE4yTWo4VktqbWFEOWJPa2xadV8yUHJvdVA2UEtRWTNReDJXV3JOaXNXNTJFdU9ZSUpBaV9sV1pTejRyQ0ZCWWYxYVMzaUNlbGQwYjjSAWZBVV95cUxNNHE5anFwNTZwWl9KM3ZrcGN3dGt4R2lHZ2xwTl92ZTJ2c19ud09zNENhMVpFcDJXQ3JMbFM1SUJVOUMydEhXcnlNUlZFbElzMVlGQTB6azFlZDVnWlVjTDlRUkdPTnc?oc=5",
+          "source_date": "2026-12-22"
+        },
+        {
+          "item": "문 쾅쾅 진입 \"지금 장난하나\" \"그래 왔다 아이가\" 부산 경찰의 일망 타진",
+          "hook": "문 쾅쾅 진입 지금 장난하나 그래 왔다 아이가 부산 경찰의 일망 타진",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95cnNfSGRLS3VxUUxEdmktNUREeXRHTERqanIxc3o2QW9ldUlHeHNCeWM2aXh3ajRHYVNnVktldS1hTHNJYTlJY0xzbXFuOXM4T0xYeWFWM3IxMTJWbW9UbUxuV2FMWkp3dUc0TFpUZmh0b245cHQ5eNIBeEFVX3lxTE50Y1d1THE0VzNZN3FReTAyNzBHbjAycUZCZVJuYnloclN6eGN3RzdYYmkzeEhrdVpBNVFzU1N1SUhkMjloX1BlMVJWZzZoODVHekZUcnFDdW94c19vZnd2SER5UXFJeEd2SWZhelowbUd6d0FwVllPSw?oc=5",
+          "source_date": "2026-12-22"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": []
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 5
+    },
+    {
+      "categories": [
+        {
+          "id": "world",
+          "title": "🌍 국제·해외토픽",
+          "items": [
+            {
+              "item": "“노벨상 노린 트럼프, 김정은과 ‘주한미군 철수’ 직거래 가능”",
+              "hook": "노벨상 노린 트럼프, 김정은과 주한미군 철수 직거래 가능",
+              "topic": "북한",
+              "summary": "“노벨상 노린 트럼프, 김정은과 ‘주한미군 철수’ 직거래 가능” “노벨상 노린 트럼프, 김정은과 ‘주한미군 철수’ 직거래 가능”    조선일보    \"아시아·유럽 안보 뗄 수 없다\"…유럽도 북중러 밀착 경계    연합뉴스    [심층: 한반도 분쟁과 중러 개입] 2. 중러 개입 대비하는 미한…억제엔 '한계'    VOA 한국어 홈페이지    “북중러 연대 속 셈법은 서로 달라…韓, 결속의 틈새 파고들어야”    매일경제    강대국 직거래에 흔들리는 동맹...'다음은 한반도' 경고    YTN",
+              "openings": [
+                "“노벨상 노린 트럼프, 김정은과 ‘주한미군 철수’ 직거래 가능”."
+              ],
+              "source_name": "조선일보",
+              "source_date": "2026-12-21",
+              "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3d2YVBDejh6N2RHSm9XdlM0SzZjbkFreVpfUEFwejliVnNQNmp6d2dzcmk0NktXakRmdzM5WXBpWlFRaW4xYnVrTnREbjRWS21hV2R3aWgyZmtaTUlOVXFEdVhSMng4V19BajJ6b29nMGIyenFFODZ1U0NVbTNsTjREN3NKY2JfTmZtTWRhZ2tyS0ZvaHRpLWRLZWJldw?oc=5",
+              "priority": "B"
+            }
+          ]
+        },
+        {
+          "id": "incident",
+          "title": "⚠️ 사건·사고",
+          "items": [
+            {
+              "item": "\"경찰 신고할까\"… 몰카범 협박해 2700만원 뜯은 몰카범",
+              "hook": "경찰 신고할까… 몰카범 협박해 2700만원 뜯은 몰카범",
+              "topic": "사건",
+              "summary": "\"경찰 신고할까\"… 몰카범 협박해 2700만원 뜯은 몰카범 \"경찰 신고할까\"… 몰카범 협박해 2700만원 뜯은 몰카범    조선일보",
+              "openings": [
+                "\"경찰 신고할까\"… 몰카범 협박해 2700만원 뜯은 몰카범."
+              ],
+              "source_name": "조선일보",
+              "source_date": "2026-12-22",
+              "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNem5SX3RqUEwxYmY4M3hvQ0VxSU43Q0FHWTB2OV9pQVhiOXZObzVNSkY1SWw2dGFId2d3elJva2g4WkQ4QkhDZkJfcU5RWlBlSTNia0RrS05Ud204c0FXZGRBMy0xY2RIeHRMYnBMM1NmakhFZzVBNFZsQUxsVmo2Z1A2eU01a1BuZlJzLUFMano?oc=5",
+              "priority": "B"
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 5
+    }
+  ]
+}

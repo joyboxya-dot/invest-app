@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-10",
+  "built_at": "2026-12-10 19:41",
+  "timezone": "Asia/Seoul",
+  "backend": "rss",
+  "channels": [
+    {
+      "board_summary": "12/10 기준, 후보 5건에서 장면·갈등·기괴 과학 축으로 5건을 골랐다. 금리·환율·증시 시황은 뺐다. 매일 바뀌는 숫자보다 다시 보고 싶은 사건만 남겼다.",
+      "items": [
+        {
+          "item": "중증장애인 의자에 묶어 숨지게 한 시설 직원 2명 1심서 금고형 집행유예",
+          "hook": "중증장애인 의자에 묶어 숨지게 한 시설 직원 2명 1심서 금고형 집행유예",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "MBC 뉴스",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kMXNBWDRNdmtoc19iWTFqQVFteXpoOUoyNFVHaE1tckpuQXA3Vmo0cEZYRWk5WHMzR1pYRVhiLWdWS2Fqbm9YaXBkdnZJQ1lTZURfdjU1d2pMR3otNHhOMjJYQU5IWmdMLTctZUNHYnU5Z01NUDVF0gF3QVVfeXFMT3NrVl9TWTRzd2lNOG5tZTdQSjE1VFdDZEYyWlM0eWxwS2ZUaVpoV0xxTHluWDAtakVRV0RSdkRVcUlaVzkwVmNJZ3VLVWpEVHNweWF6NVlvQk9rUXNpOWdPaWN4MnJxSE9Sa1RtWTNxQ0g0MjFfX2c?oc=5",
+          "source_date": "2026-12-10"
+        },
+        {
+          "item": "충북 동물위생시험소·전북대 수의대·바이오포아, 가축질병 진단역량 우수기관",
+          "hook": "충북 동물위생시험소·전북대 수의대·바이오포아, 가축질병 진단역량 우수기관",
+          "topic": "과학",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "데일리벳",
+          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rSm9ySms1STMyVUQ4cWlhWU5EaHNPZzVaTE42UWFBdXJYNVViRlBhZHhTQWUzaEQ1ZndMNEdJeWZiR0V4Y0V3bGI5MnZZMEJSUjg0R1ROa3Y?oc=5",
+          "source_date": "2026-12-10"
+        },
+        {
+          "item": "슈주 신동, 테슬라 불법개조 소개 논란…\"법적 기준 몰라\" 사과",
+          "hook": "슈주 신동, 테슬라 불법개조 소개 논란…법적 기준 몰라 사과",
+          "topic": "이슈",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "연합뉴스TV",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIb0oyTGdkUFRkYUY4aFJvZHZOME43VFBWTzFoYW9SYzFaQlhpOGotX3pDYlg0clo4X25Rb1E5Mmh3ZU1tNGV2cURTcXVLQ0JRSGY3SFZOUm9qNlFIZmpKS2V5YU5WanM?oc=5",
+          "source_date": "2026-12-10"
+        },
+        {
+          "item": "코요태 신지, 지간신경종 치료 근황…“어릴 때 건강 관리 잘해야”",
+          "hook": "코요태 신지, 지간신경종 치료 근황…어릴 때 건강 관리 잘해야",
+          "topic": "연예",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "YTN",
+          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OWmZnVVdtRUlaNWV2MzA4VWhsSjJreGlqZEJlenBWNTJBMVhqOWF5WEI4U0ItSWU2U1UyLW5CY0NDbjVQMFZSdkVhVHVrcEJkdkE0ekQxT2xwOGx1c0E?oc=5",
+          "source_date": "2026-12-10"
+        },
+        {
+          "item": "순경 다음이? “경위”…한준호, 경찰 계급 질문에 ‘오답’",
+          "hook": "순경 다음이? 경위…한준호, 경찰 계급 질문에 오답",
+          "topic": "사건",
+          "why": "특이해서 끝까지 보게 되는 소재.",
+          "source_name": "한겨레",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsVkRYQkNuRmx5UjFQV0FtZ0o0VTRHRmh0RTFGeF9LeGRMU1EydjdtVUVQWjAwdHdiNnNObTVnWGs0Y2NBS3MyckdfcTVvWFNHTjh1S2VaRXFYbGlSendVWVl4YlBOVHg3eWc?oc=5",
+          "source_date": "2026-12-10"
+        }
+      ],
+      "top5": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "buckets": {
+        "domestic": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "money": [],
+        "tech": [],
+        "weird_science": [
+          2
+        ]
+      },
+      "cta": "원하면 다음 단계로 20개를 30초 쇼츠 대본 제목+오프닝+클로징까지 확장해줄 수 있다.",
+      "id": "gunlimbo",
+      "name": "군림보",
+      "blurb": "권력·갈등·돈·안보·기술패권·기괴과학",
+      "format": "gunlimbo",
+      "mode": "rss",
+      "model": "",
+      "news_count": 5
+    },
+    {
+      "categories": [],
+      "tips": {
+        "opening": "첫 1~2초에 훅 제목을 입말로 던지고, 바로 숫자나 결과 한 줄.",
+        "edit": "자막이 본문. 컷 1.5초, 얼굴·장면은 보조. 출처는 하단 고정.",
+        "uploads": "평일 8~12개, 주말 6~8개. A를 아침, B를 오후, C는 예비."
+      },
+      "id": "news_mix",
+      "name": "뇌전구",
+      "blurb": "사건·연예 근황·과학·국제 — 훅 제목 + 1줄 요약",
+      "format": "mix",
+      "mode": "rss",
+      "model": "",
+      "news_count": 6
+    }
+  ]
+}
